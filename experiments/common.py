@@ -53,7 +53,7 @@ class MoocSnapshot:
         return matrix.reshape(self.total_items, 28 // target_days,
                               target_days // native_days).sum(axis=2)
 
-    def _outputs(self, cn, cs, rn, rs, class_native_days, rank_native_days, monitor, changed):
+    def _features(self, cn, cs, rn, rs, class_native_days, rank_native_days, monitor, changed):
         cn = self._reduce(cn, class_native_days, self.class_days)
         rn = self._reduce(rn, rank_native_days, self.rank_days)
         if self.class_style == 'NS':
@@ -67,14 +67,13 @@ class MoocSnapshot:
             class_parts = [np.add.reduceat(cn, self.offsets), np.add.reduceat(cs, self.offsets),
                            cn[target], cs[target]]
         rank_parts = [rn] + ([rs] if self.rank_style == 'NS' else [])
-        class_features = np.column_stack(class_parts + [static[target]])
-        rank_features = np.column_stack(rank_parts + [static])
         return {
-            'prediction': expit(linear_score(class_features, self.models['classifier'])),
-            'ranking': ranking(linear_score(rank_features, self.models['ranker']), self.offsets, self.sizes),
+            'classifier': np.column_stack(class_parts + [static[target]]),
+            'ranker': np.column_stack(rank_parts + [static]),
             'monitor': np.asarray(monitor, dtype=np.int64)}
 
-    def evaluate(self, rows, shared, changed=False):
+    def inputs(self, rows, shared, changed=False):
+        """Return the two unstandardized model matrices and exact monitoring totals."""
         rows = np.asarray(rows, dtype=np.int64).reshape(-1, 6)
         specs = self.specs(shared)
         def block(slot):
@@ -94,11 +93,22 @@ class MoocSnapshot:
             monitor = np.column_stack([np.add.reduceat(cn.sum(axis=1), self.offsets),
                                        np.add.reduceat(cs.sum(axis=1), self.offsets)])
         else:
-            rn, rs, rd = block(1)
+            rn, rs, rd = (cn, cs, cd) if getattr(self, 'project_counts', False) else block(1)
             monitor = np.zeros((self.npeople, 2), dtype=np.int64)
             part = rows[rows[:, 0] == 2]
             np.add.at(monitor, part[:, 1], part[:, 4:6])
-        return self._outputs(cn, cs, rn, rs, cd, rd, monitor, changed)
+        return self._features(cn, cs, rn, rs, cd, rd, monitor, changed)
+
+    def _outputs(self, inputs):
+        prediction = expit(linear_score(inputs['classifier'], self.models['classifier']))
+        scores = linear_score(inputs['ranker'], self.models['ranker'])
+        return {
+            'prediction': prediction,
+            'ranking': ranking(scores, self.offsets, self.sizes),
+            'monitor': inputs['monitor']}
+
+    def evaluate(self, rows, shared, changed=False):
+        return self._outputs(self.inputs(rows, shared, changed))
 
     def oracle(self, changed=False):
         raw = self.raw_changed if changed else self.raw
@@ -112,13 +122,13 @@ class MoocSnapshot:
         person = raw.groupby('qid', sort=False).value.agg(n='size', s='sum')
         monitor = np.zeros((self.npeople, 2), dtype=np.int64)
         monitor[person.index.to_numpy()] = person[['n', 's']].to_numpy()
-        return self._outputs(n, s, n, s, days_width, days_width, monitor, changed)
+        return self._outputs(self._features(n, s, n, s, days_width, days_width, monitor, changed))
 
 
 def load_snapshots():
-    path = os.environ.get('GFORM_SELECTION_OVERLAY')
+    path = os.environ.get('ANALYTICS_SELECTION_OVERLAY')
     if not path:
-        raise RuntimeError('Run selection first; GFORM_SELECTION_OVERLAY is required.')
+        raise RuntimeError('Run selection first; ANALYTICS_SELECTION_OVERLAY is required.')
     overlay = json.loads(Path(path).read_text(encoding='utf-8'))
     choice = overlay['MoocRadar']
     mooc = [MoocSnapshot(snapshot, choice)

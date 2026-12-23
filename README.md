@@ -6,7 +6,7 @@ The study compares separate and shared aggregate representations on MoocRadar, A
 
 ## Getting started
 
-Create the environment and open JupyterLab from the repository root:
+The published measurements are included in [measurements/](measurements/). To reproduce the tables, open [experiment.ipynb](experiment.ipynb) from the repository root and select **Run All**. The default configuration needs no database, credentials, or source datasets.
 
 ```sh
 conda env create -f environment.yml
@@ -14,15 +14,23 @@ conda activate educational-analytics
 jupyter lab experiment.ipynb
 ```
 
-`environment.yml` reproduces the Windows Python 3.11 environment used for the measurements. It includes a platform-specific PyArrow build. For other platforms, install compatible builds of the packages in `requirements.txt`, then install `requirements-notebooks.txt`. ClickHouse runs in a Linux container using `compose.yaml`, or on an existing local server of the same version (25.3.2.39).
+The environment file targets the Windows Python 3.11 setup used in the study, including a platform-specific PyArrow build. On other platforms, use compatible builds of the packages in `requirements.txt` and install `requirements-notebooks.txt`.
 
-Open [experiment.ipynb](experiment.ipynb) in the repository root. It covers data preparation, experiment execution, and result analysis in one workflow. Paths and the run mode are set once at the top. With `RESULTS = None`, the notebook prepares missing inputs and runs a new experiment. Set `RESULTS` to an existing result directory to skip preparation and measurement and inspect that run.
+### What the notebook reproduces
 
-Verification of an existing run requires its original prepared inputs and matching source code.
+With `RESULTS = Path('measurements')`, the notebook verifies the SHA-256 checksums in [release.json](measurements/release.json) and recomputes paired means, confidence intervals, storage comparisons, and catalog sensitivity from the recorded trials. It reads the input checks and quality intervals from aggregate reports. Recomputing those reports requires the original datasets.
 
-Download the MoocRadar source files and the Moodle ZIP from the links below before preparing the data. ALPACAS is downloaded by its preparation function. Prepared data, credentials, and results stay outside version control.
+The files in `measurements/` contain trial timings, settings, and aggregate results. They contain no student event records, individual labels, or individual predictions. The notebook leaves these files unchanged.
 
-The notebook imports the Python functions directly. The experiment can also be called from other Python code:
+### Run from the sources
+
+Use ClickHouse 25.3.2.39, either locally or with the included `compose.yaml`. Set `RESULTS = None` in the same notebook. Use `MODE = 'smoke'` for a short systems check or `MODE = 'measure'` for the complete analysis. A full run also verifies input matrices directly in ClickHouse and computes held-out quality intervals. If calibration selects the published MoocRadar configurations, the notebook measures a separate paired comparison against column projection. Use the same computer and a quiet server for all timed comparisons.
+
+Set `RESULTS` to an existing local run directory to validate that run with its original code and prepared inputs.
+
+Download the MoocRadar source files and the Moodle ZIP from the links below before preparing the data. ALPACAS is downloaded by its preparation function. Git ignores local inputs, prepared data, credentials, and new runs under `outputs/`.
+
+The notebook imports the Python functions directly. The four primary modules can also be called from other Python code:
 
 ```python
 from experiments.run import run_experiment
@@ -60,7 +68,9 @@ Percentage reductions for the shared representation relative to separate storage
 | ALPACAS | 49.1% | 30.4% | 49.7% | 44.3% |
 | Moodle | 36.5% | 31.4% | 48.5% | 42.6% |
 
-These values are from the manuscript's measured experiment. The notebook displays results from the selected local run. Joint enumeration selected the same configuration as independent selection followed by union and took 42.0% longer. At replication factor 50, the maintenance comparison did not establish a response-time benefit of the adaptive policy over batch processing.
+These values are from the manuscript's measured experiment. The notebook displays the published results by default. Joint enumeration selected the same configuration as independent selection followed by union and took 42.0% longer. At replication factor 50, the maintenance comparison did not establish a response-time benefit of the adaptive policy over batch processing.
+
+On ALPACAS, merging identical tables yields the same physical layout as the shared representation. On Moodle, two 28-day counts supply one 56-day total. On MoocRadar, keeping separate monitoring totals but sharing columns is an intermediate layout. The shared representation used 23.4% fewer bytes than this layout. Within their paired comparison the mean batch response, construction and update times were 7.8%, 41.1% and 37.9% lower, respectively. Timing intervals are conditional on the measured workloads and host.
 
 ## Datasets
 

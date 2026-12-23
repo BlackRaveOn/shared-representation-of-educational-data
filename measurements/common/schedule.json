@@ -1,0 +1,32 @@
+[
+  {
+    "index": 3,
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07"
+  },
+  {
+    "index": 5,
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1"
+  },
+  {
+    "index": 0,
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16"
+  },
+  {
+    "index": 2,
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30"
+  },
+  {
+    "index": 1,
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23"
+  },
+  {
+    "index": 4,
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21"
+  }
+]

@@ -10,8 +10,8 @@ P = Path(__file__).resolve().parent
 
 
 class TransferSnapshot:
-    def __init__(self, dataset, directory, choice):
-        root = P.parent / 'data' / directory / 'serving'
+    def __init__(self, dataset, directory, choice, *, data_dir=P.parent / 'data'):
+        root = Path(data_dir) / directory / 'serving'
         self.dataset = dataset
         self.name = 'alpacas_2020-21' if dataset == 'ALPACAS' else 'moodle_2025-P1'
         self.window_days = 56
@@ -49,15 +49,14 @@ class TransferSnapshot:
             result = np.column_stack((result, self.people.course_flag.to_numpy(dtype=np.float64)))
         return result
 
-    def _predict(self, counts):
+    def _predict(self, features):
         parameters = self.model_payload['predictor']
-        features = self._features(counts)
         mean, scale, coef = (np.asarray(parameters[key], dtype=np.float64)
                              for key in ['mean', 'scale', 'coef'])
         assert features.shape[1] == len(coef) == len(mean) == len(scale)
         return expit(((features - mean) / scale) @ coef + float(parameters['intercept']))
 
-    def evaluate(self, rows, shared, changed=False):
+    def inputs(self, rows, shared, changed=False):
         """Consume common SQL rows: slot, qid, item, bin, n, s."""
         rows = np.asarray(rows, dtype=np.int64).reshape(-1, 6)
         count = np.zeros((self.population, self.window_days // self.days, self.nchannels), dtype=np.int64)
@@ -69,7 +68,11 @@ class TransferSnapshot:
             monitor = np.zeros((self.population, self.nchannels), dtype=np.int64)
             observed = rows[rows[:, 0] == 1]
             monitor[observed[:, 1], observed[:, 2]] = observed[:, 4]
-        return {'probability': self._predict(count), 'monitor': monitor}
+        return {'classifier': self._features(count), 'monitor': monitor}
+
+    def evaluate(self, rows, shared, changed=False):
+        inputs = self.inputs(rows, shared, changed)
+        return {'probability': self._predict(inputs['classifier']), 'monitor': inputs['monitor']}
 
     def oracle(self, changed=False):
         """Reconstruct expectations independently by grouping canonical raw rows."""
@@ -84,7 +87,7 @@ class TransferSnapshot:
             monitor = np.zeros((self.population, self.nchannels), dtype=np.int64)
             for (qid, item), value in raw.groupby(['qid', 'item'], sort=False).size().items():
                 monitor[int(qid), int(item)] = int(value)
-            self._oracle_cache[key] = {'probability': self._predict(count), 'monitor': monitor}
+            self._oracle_cache[key] = {'probability': self._predict(self._features(count)), 'monitor': monitor}
         return self._oracle_cache[key]
 
 

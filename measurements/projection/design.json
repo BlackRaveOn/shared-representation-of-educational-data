@@ -1,0 +1,21 @@
+{
+  "phases": [
+    "answer",
+    "build",
+    "update"
+  ],
+  "sessions": 3,
+  "rounds": 60,
+  "warmups": 3,
+  "schedule": [
+    "2020-11-30",
+    "2020-11-23",
+    "2020-11-16",
+    "2020-12-07"
+  ],
+  "seed": 790021,
+  "variants": [
+    "projection",
+    "shared_selected"
+  ]
+}

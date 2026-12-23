@@ -1,0 +1,136 @@
+[
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "population": 2387,
+    "window_days": 28,
+    "event_rows": 201005,
+    "changed_event_rows": 198989,
+    "deleted_rows": 2016,
+    "task_set": [
+      "classification",
+      "top5_ranking",
+      "monitoring"
+    ],
+    "canonical_native_bytes": 577085,
+    "changed_canonical_native_bytes": 571823,
+    "common_metadata_bytes": 91205,
+    "changed_common_metadata_bytes": 84216,
+    "class_config": "d28_NS",
+    "rank_config": "d28_N"
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "population": 1236,
+    "window_days": 56,
+    "event_rows": 239702,
+    "changed_event_rows": 237308,
+    "deleted_rows": 2394,
+    "task_set": [
+      "classification",
+      "monitoring"
+    ],
+    "canonical_native_bytes": 385368,
+    "changed_canonical_native_bytes": 382598,
+    "common_metadata_bytes": 5488,
+    "changed_common_metadata_bytes": 5488,
+    "selected_bin_days": 28
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "population": 4036,
+    "window_days": 28,
+    "event_rows": 432382,
+    "changed_event_rows": 428061,
+    "deleted_rows": 4321,
+    "task_set": [
+      "classification",
+      "top5_ranking",
+      "monitoring"
+    ],
+    "canonical_native_bytes": 1210718,
+    "changed_canonical_native_bytes": 1200617,
+    "common_metadata_bytes": 129846,
+    "changed_common_metadata_bytes": 119903,
+    "class_config": "d28_NS",
+    "rank_config": "d28_N"
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "population": 3643,
+    "window_days": 28,
+    "event_rows": 372903,
+    "changed_event_rows": 369177,
+    "deleted_rows": 3726,
+    "task_set": [
+      "classification",
+      "top5_ranking",
+      "monitoring"
+    ],
+    "canonical_native_bytes": 1040432,
+    "changed_canonical_native_bytes": 1031441,
+    "common_metadata_bytes": 119699,
+    "changed_common_metadata_bytes": 110217,
+    "class_config": "d28_NS",
+    "rank_config": "d28_N"
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "population": 3951,
+    "window_days": 28,
+    "event_rows": 425725,
+    "changed_event_rows": 421472,
+    "deleted_rows": 4253,
+    "task_set": [
+      "classification",
+      "top5_ranking",
+      "monitoring"
+    ],
+    "canonical_native_bytes": 1189565,
+    "changed_canonical_native_bytes": 1179476,
+    "common_metadata_bytes": 126326,
+    "changed_common_metadata_bytes": 116473,
+    "class_config": "d28_NS",
+    "rank_config": "d28_N"
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "population": 1399,
+    "window_days": 56,
+    "event_rows": 1245145,
+    "changed_event_rows": 1232756,
+    "deleted_rows": 12389,
+    "task_set": [
+      "classification",
+      "monitoring"
+    ],
+    "canonical_native_bytes": 1466467,
+    "changed_canonical_native_bytes": 1453307,
+    "common_metadata_bytes": 8845,
+    "changed_common_metadata_bytes": 8845,
+    "selected_bin_days": 56
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "days": 1,
+    "n": 1386,
+    "auc": 0.6608481209456925,
+    "logloss": 0.6858949397174465,
+    "brier": 0.23498658060070826,
+    "accuracy": 0.6313131313131313,
+    "table_bytes": 41435,
+    "model_bytes": 4944,
+    "metadata_bytes": 73,
+    "total_bytes": 46452,
+    "seconds": 0.015303259997745044,
+    "feasible": false
+  },
+  {
+    "days": 7,
+    "n": 1386,
+    "auc": 0.6699640808449043,
+    "logloss": 1.092998195794897,
+    "brier": 0.239829850916083,
+    "accuracy": 0.6421356421356421,
+    "table_bytes": 16652,
+    "model_bytes": 1042,
+    "metadata_bytes": 73,
+    "total_bytes": 17767,
+    "seconds": 0.00649923000310082,
+    "feasible": false
+  },
+  {
+    "days": 14,
+    "n": 1386,
+    "auc": 0.6627845386801051,
+    "logloss": 1.016517505686758,
+    "brier": 0.23779763214317443,
+    "accuracy": 0.6428571428571429,
+    "table_bytes": 11681,
+    "model_bytes": 605,
+    "metadata_bytes": 74,
+    "total_bytes": 12360,
+    "seconds": 0.004914190003182739,
+    "feasible": false
+  },
+  {
+    "days": 28,
+    "n": 1386,
+    "auc": 0.6805371790060579,
+    "logloss": 0.6320504377455648,
+    "brier": 0.22090546258939395,
+    "accuracy": 0.6385281385281385,
+    "table_bytes": 8266,
+    "model_bytes": 370,
+    "metadata_bytes": 74,
+    "total_bytes": 8710,
+    "seconds": 0.003937869996298105,
+    "feasible": true
+  },
+  {
+    "days": 56,
+    "n": 1386,
+    "auc": 0.6848496220447113,
+    "logloss": 0.6446947319714216,
+    "brier": 0.22654028782830934,
+    "accuracy": 0.6233766233766234,
+    "table_bytes": 6749,
+    "model_bytes": 253,
+    "metadata_bytes": 74,
+    "total_bytes": 7076,
+    "seconds": 0.0033216500014532357,
+    "feasible": true
+  }
+]

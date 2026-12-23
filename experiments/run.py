@@ -20,7 +20,7 @@ MODULES = ('selection', 'common', 'scaling', 'maintenance')
 ENVIRONMENT_KEYS = (
     'CLICKHOUSE_HOST', 'CLICKHOUSE_PORT', 'CLICKHOUSE_USER', 'CLICKHOUSE_PASSWORD',
     'OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS', 'NUMEXPR_NUM_THREADS',
-    'PYTHONHASHSEED', 'GFORM_SELECTION_DIR', 'GFORM_SELECTION_OVERLAY',
+    'PYTHONHASHSEED', 'ANALYTICS_SELECTION_DIR', 'ANALYTICS_SELECTION_OVERLAY',
 )
 
 
@@ -200,8 +200,8 @@ def run_experiment(mode='measure', out=None, connection_file=None, modules=None,
             raise FileNotFoundError('Run selection first or supply a completed selection_dir')
     smoke = mode == 'smoke'
     with execution_environment(connection_file):
-        os.environ['GFORM_SELECTION_DIR'] = str(selection_dir)
-        os.environ['GFORM_SELECTION_OVERLAY'] = str(selection_dir / 'overlay.json')
+        os.environ['ANALYTICS_SELECTION_DIR'] = str(selection_dir)
+        os.environ['ANALYTICS_SELECTION_OVERLAY'] = str(selection_dir / 'overlay.json')
         out.mkdir(parents=True)
         state = {'started_at_utc': stamp(), 'smoke': smoke, 'requested_modules': requested,
                  'status': 'running', 'completed_modules': [], 'module_status': {}}

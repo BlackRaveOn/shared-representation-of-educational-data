@@ -1,0 +1,179 @@
+{
+  "original": {
+    "combinations": 1200,
+    "ratios": [
+      1.0,
+      1.25,
+      1.5
+    ],
+    "same_models": 1200,
+    "feasible_unions": 1200,
+    "unique_choices": 6
+  },
+  "calibrations": [
+    {
+      "calibration": "moocradar_primary",
+      "quality_vectors": 400,
+      "feasible_default": 24,
+      "max_time_ratio": 1.0,
+      "union_vectors": 400,
+      "union_equals_compact": 400,
+      "union_misses_feasible_cap": 16,
+      "storage_time_conflicts": 16,
+      "stable_separation": 0,
+      "all_blocks_faster": 0
+    },
+    {
+      "calibration": "fold0",
+      "quality_vectors": 400,
+      "feasible_default": 14,
+      "max_time_ratio": 1.0,
+      "union_vectors": 1,
+      "union_equals_compact": 1,
+      "union_misses_feasible_cap": 1,
+      "storage_time_conflicts": 44,
+      "stable_separation": 0,
+      "all_blocks_faster": 0
+    },
+    {
+      "calibration": "fold1",
+      "quality_vectors": 400,
+      "feasible_default": 2,
+      "max_time_ratio": 1.0,
+      "union_vectors": 1,
+      "union_equals_compact": 1,
+      "union_misses_feasible_cap": 0,
+      "storage_time_conflicts": 48,
+      "stable_separation": 3,
+      "all_blocks_faster": 0
+    },
+    {
+      "calibration": "fold2",
+      "quality_vectors": 400,
+      "feasible_default": 24,
+      "max_time_ratio": 1.0,
+      "union_vectors": 1,
+      "union_equals_compact": 1,
+      "union_misses_feasible_cap": 0,
+      "storage_time_conflicts": 32,
+      "stable_separation": 0,
+      "all_blocks_faster": 0
+    },
+    {
+      "calibration": "fold3",
+      "quality_vectors": 400,
+      "feasible_default": 24,
+      "max_time_ratio": 1.0,
+      "union_vectors": 1,
+      "union_equals_compact": 1,
+      "union_misses_feasible_cap": 0,
+      "storage_time_conflicts": 52,
+      "stable_separation": 36,
+      "all_blocks_faster": 0
+    }
+  ],
+  "comparisons": [
+    {
+      "calibration": "fold0",
+      "compact": "d28_N__d14_N",
+      "fastest": "d28_NS__d14_N",
+      "extra_bytes": 111,
+      "fast_ms": 3.294489998370409,
+      "compact_ms": 3.298190006171353,
+      "max_omitted_fast_ms": 3.3140874984383117,
+      "min_omitted_compact_ms": 3.2833000041136984,
+      "faster_blocks": 2,
+      "vectors": 4
+    },
+    {
+      "calibration": "fold0",
+      "compact": "d7_N__d28_N",
+      "fastest": "d7_N__d7_NS",
+      "extra_bytes": 299,
+      "fast_ms": 3.3843299956060946,
+      "compact_ms": 3.389330004574731,
+      "max_omitted_fast_ms": 3.399824996449752,
+      "min_omitted_compact_ms": 3.329825009132037,
+      "faster_blocks": 2,
+      "vectors": 40
+    },
+    {
+      "calibration": "fold1",
+      "compact": "d28_N__d28_NS",
+      "fastest": "d28_NS__d28_NS",
+      "extra_bytes": 115,
+      "fast_ms": 5.157189999590628,
+      "compact_ms": 5.392170004779473,
+      "max_omitted_fast_ms": 5.212824999034638,
+      "min_omitted_compact_ms": 5.1509875047486275,
+      "faster_blocks": 2,
+      "vectors": 45
+    },
+    {
+      "calibration": "fold1",
+      "compact": "d7_NS__d28_N",
+      "fastest": "d7_NS__d28_NS",
+      "extra_bytes": 44,
+      "fast_ms": 6.067020000773482,
+      "compact_ms": 6.358009998803027,
+      "max_omitted_fast_ms": 6.127587497758213,
+      "min_omitted_compact_ms": 6.1720999983663205,
+      "faster_blocks": 3,
+      "vectors": 3
+    },
+    {
+      "calibration": "fold2",
+      "compact": "d14_NS__d28_N",
+      "fastest": "d14_NS__d14_N",
+      "extra_bytes": 43,
+      "fast_ms": 7.7055899979313836,
+      "compact_ms": 8.04651000071317,
+      "max_omitted_fast_ms": 7.7770874959242065,
+      "min_omitted_compact_ms": 7.749349999357946,
+      "faster_blocks": 4,
+      "vectors": 32
+    },
+    {
+      "calibration": "fold3",
+      "compact": "d28_NS__d14_N",
+      "fastest": "d14_NS__d14_N",
+      "extra_bytes": 233,
+      "fast_ms": 9.078290002071299,
+      "compact_ms": 9.36138000106439,
+      "max_omitted_fast_ms": 9.115987500990741,
+      "min_omitted_compact_ms": 9.238562499376712,
+      "faster_blocks": 4,
+      "vectors": 36
+    },
+    {
+      "calibration": "fold3",
+      "compact": "d28_N__d14_N",
+      "fastest": "d14_N__d14_N",
+      "extra_bytes": 120,
+      "fast_ms": 8.828830005950294,
+      "compact_ms": 8.87329000106547,
+      "max_omitted_fast_ms": 8.923412508011097,
+      "min_omitted_compact_ms": 8.743287497054553,
+      "faster_blocks": 2,
+      "vectors": 16
+    },
+    {
+      "calibration": "moocradar_primary",
+      "compact": "d28_N__d1_N",
+      "fastest": "d14_N__d1_N",
+      "extra_bytes": 120,
+      "fast_ms": 15.238749998388812,
+      "compact_ms": 15.251169996918179,
+      "max_omitted_fast_ms": 15.322049999667797,
+      "min_omitted_compact_ms": 15.152649997617118,
+      "faster_blocks": 2,
+      "vectors": 16
+    }
+  ],
+  "totals": {
+    "quality_vectors": 2000,
+    "storage_time_conflicts": 192,
+    "stable_separation": 39,
+    "all_blocks_faster": 0
+  }
+}

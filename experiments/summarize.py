@@ -32,6 +32,9 @@ def clean_context(frame):
 
 def contrasts(module, variants):
     variants = set(variants)
+    if module == 'projection':
+        assert variants == {'projection', 'shared_selected'}
+        return [('projection', 'shared_selected')]
     if module == 'common':
         assert variants == {'separate_selected', 'shared_selected'}, variants
         return [('separate_selected', 'shared_selected')]
@@ -91,7 +94,7 @@ def paired_summary(frame, baseline, variant, uncertainty, module):
             'rounds_per_stratum': values.shape[1], 'bootstrap_resamples': uncertainty['resamples']}
 
 
-def summarize_module(path, protocol):
+def summarize_module(path, protocol, *, write=True):
     module = path.name
     complete = json.loads((path / 'run_complete.json').read_text(encoding='utf-8'))
     assert complete['complete']
@@ -132,24 +135,26 @@ def summarize_module(path, protocol):
               'timings_sha256': complete['timings_sha256']}
     result = json.loads(json.dumps(result, allow_nan=False,
                                    default=lambda value: value.item() if isinstance(value, np.generic) else value.tolist()))
-    save(path / 'summary.json', result)
-    pd.DataFrame(comparisons).to_csv(path / 'comparisons.csv', index=False)
-    pd.DataFrame(storage).to_csv(path / 'storage_comparisons.csv', index=False)
+    if write:
+        save(path / 'summary.json', result)
+        pd.DataFrame(comparisons).to_csv(path / 'comparisons.csv', index=False)
+        pd.DataFrame(storage).to_csv(path / 'storage_comparisons.csv', index=False)
     return result
 
 
-def summarize(results):
+def summarize(results, *, write=True):
     results = Path(results)
     protocol = json.loads((results / 'protocol_frozen.json').read_text(encoding='utf-8'))
     state = json.loads((results / 'campaign.json').read_text(encoding='utf-8'))
     assert state['status'] == 'completed', 'Incomplete campaigns cannot generate publication summaries'
-    modules = [summarize_module(results / name, protocol) for name in state['completed_modules']]
+    modules = [summarize_module(results / name, protocol, write=write) for name in state['completed_modules']]
     aggregate = {'protocol_version': protocol['version'], 'smoke': state['smoke'],
                  'comparisons': [x for m in modules for x in m['comparisons']],
                  'storage': [x for m in modules for x in m['storage']],
                  'modules': {m['module']: m['counts'] for m in modules},
                  'primary_statistic': protocol['primary_statistic'], 'uncertainty': protocol['uncertainty']}
-    save(results / 'summary.json', aggregate)
+    if write:
+        save(results / 'summary.json', aggregate)
     print(json.dumps({'modules': aggregate['modules'], 'comparisons': len(aggregate['comparisons'])}), flush=True)
     return aggregate
 

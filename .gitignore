@@ -3,6 +3,9 @@
 /local_data/
 /results/
 /outputs/
+/measurements/**/summary.json
+/measurements/**/comparisons.csv
+/measurements/**/storage_comparisons.csv
 
 # Credentials
 .env

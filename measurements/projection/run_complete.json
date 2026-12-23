@@ -1,0 +1,12 @@
+{
+  "module": "projection",
+  "started_utc": "2026-12-12T21:24:48.742804+00:00",
+  "completed_utc": "2026-12-12T21:29:42.550952+00:00",
+  "timing_rows": 4536,
+  "measured_rows": 4320,
+  "warmup_rows": 216,
+  "timings_sha256": "aa5126caa9fcfe3611b2d28f404514d7330001d551868bc8603c696b7761984b",
+  "complete": true,
+  "expected_measured_rows": 4320,
+  "correctness_checks": 152
+}

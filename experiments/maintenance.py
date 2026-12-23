@@ -35,9 +35,9 @@ def digest(path):
 
 
 def load_models(smoke=False):
-    path = os.getenv('GFORM_SELECTION_OVERLAY')
+    path = os.getenv('ANALYTICS_SELECTION_OVERLAY')
     if not path:
-        raise RuntimeError('Run selection first; GFORM_SELECTION_OVERLAY is required.')
+        raise RuntimeError('Run selection first; ANALYTICS_SELECTION_OVERLAY is required.')
     overlay = json.loads(Path(path).read_text(encoding='utf-8'))
     record = overlay['MoocRadar']
     models = record['fixed_maintenance_models']
@@ -93,9 +93,13 @@ def prepare_case(history, models, cut=CUT, calibration=False):
         journal['new'] = rng.integers(0, 2, len(journal))
     else:
         journal = pd.read_parquet(REPRO / 'data/moocradar/workloads' / f'journal_{cut}.parquet')
-    assert journal.eid.is_unique and journal.eid.isin(raw.eid).all()
+    if not journal['new'].isin([0, 1]).all():
+        raise ValueError('Replacement outcomes must be binary')
+    if not journal.eid.is_unique or not journal.eid.isin(raw.eid).all():
+        raise ValueError('Each correction must identify a distinct existing event')
     joined = journal.merge(raw[['eid', 'qid', 'bid']], on='eid', suffixes=('', '_raw'), validate='one_to_one')
-    assert np.array_equal(joined.qid, joined.qid_raw) and np.array_equal(joined.bid, joined.bid_raw)
+    if not (np.array_equal(joined.qid, joined.qid_raw) and np.array_equal(joined.bid, joined.bid_raw)):
+        raise ValueError('Correction does not match the event participation and block')
     q = alg.structure(cases, catalog[['course_id', 'bid', 'n', 's']], 1)
     q['N'] = np.zeros(q['basecells'], dtype=np.int64)
     q['S'] = np.zeros(q['basecells'], dtype=np.int64)
@@ -141,7 +145,7 @@ class Store:
     """Manage the temporary database owned by one maintenance run."""
     def __init__(self, client, history):
         self.client = client
-        self.database = 'gform_maintenance_' + uuid.uuid4().hex[:12]
+        self.database = 'analytics_maintenance_' + uuid.uuid4().hex[:12]
         assert not client.query(f'EXISTS DATABASE {self.database}').first_row[0]
         self.owned = []
         self.history_rows = len(history)

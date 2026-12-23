@@ -1,0 +1,23 @@
+{
+  "module": "selection",
+  "started_utc": "2026-10-21T10:33:58.374468+00:00",
+  "completed_utc": "2026-10-21T10:38:19.285052+00:00",
+  "timing_rows": 78,
+  "measured_rows": 60,
+  "warmup_rows": 18,
+  "timings_sha256": "31a41e6c5f7ebb313a75e9b0136cc57e4e455f5891b5eb4bad9c5e8886c7fd5a",
+  "complete": true,
+  "smoke": false,
+  "fresh_local_fitting": true,
+  "primary_training_seed": 400016,
+  "temporal_and_pipeline_seed": 530017,
+  "overlay_sha256": "5118e7afcdbbcbd9ae89d0b39c5752027db930027cdd2c19256b2d6d36bd8368",
+  "native_history_checks": 7,
+  "native_history_checks_sha256": "af74be98dfaa6dba30f286a43ec35cfe8ccdd3e40a3640af6e4ffff3490f4801",
+  "physical_catalog": "Combined N/S table at finest requested day interval; exact success monitoring retained",
+  "pipeline_evaluations": {
+    "joint_catalog": 64,
+    "independent_union": 18
+  },
+  "pipeline_scope": "Fit 16 models; materialize 8 candidate aggregates and monitor; evaluate native candidates; choose; retire owned aggregate generation. Common event window/cases supplied."
+}

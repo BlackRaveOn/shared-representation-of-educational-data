@@ -1,0 +1,121 @@
+[
+  {
+    "scenario": "history",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "index": 0
+  },
+  {
+    "scenario": "history",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 2,
+    "fraction": 1.0,
+    "index": 1
+  },
+  {
+    "scenario": "history",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 5,
+    "fraction": 1.0,
+    "index": 2
+  },
+  {
+    "scenario": "history",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 10,
+    "fraction": 1.0,
+    "index": 3
+  },
+  {
+    "scenario": "history",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 50,
+    "fraction": 1.0,
+    "index": 4
+  },
+  {
+    "scenario": "population",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 0.25,
+    "index": 100
+  },
+  {
+    "scenario": "population",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 0.5,
+    "index": 101
+  },
+  {
+    "scenario": "population",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "index": 102
+  },
+  {
+    "scenario": "population",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 0.25,
+    "index": 110
+  },
+  {
+    "scenario": "population",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 0.5,
+    "index": 111
+  },
+  {
+    "scenario": "population",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "index": 112
+  },
+  {
+    "scenario": "population",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 0.25,
+    "index": 120
+  },
+  {
+    "scenario": "population",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 0.5,
+    "index": 121
+  },
+  {
+    "scenario": "population",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "index": 122
+  },
+  {
+    "scenario": "population",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 0.25,
+    "index": 130
+  },
+  {
+    "scenario": "population",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 0.5,
+    "index": 131
+  },
+  {
+    "scenario": "population",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "index": 132
+  }
+]

@@ -1,4 +1,6 @@
 * text=auto eol=lf
+# Preserve the exact bytes covered by the release checksums.
+measurements/** -text !eol
 *.png binary
 *.parquet binary
 *.npz binary

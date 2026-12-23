@@ -10,7 +10,7 @@ from .runtime import dumps
 class Native:
     def __init__(self, client):
         self.c = client
-        self.db = 'gform_local_' + uuid.uuid4().hex[:12]
+        self.db = 'analytics_local_' + uuid.uuid4().hex[:12]
         self.owned = set()
         self.views = set()
         self.generation = 0
@@ -124,7 +124,7 @@ class Native:
                 'sha256': digest.hexdigest()}
 
     def close(self):
-        assert self.db.startswith('gform_local_')
+        assert self.db.startswith('analytics_local_')
         self.c.command(f'DROP DATABASE {self.db} SYNC')
 
 

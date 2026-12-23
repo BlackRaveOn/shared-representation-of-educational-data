@@ -1,0 +1,15 @@
+{
+  "module": "scaling",
+  "started_utc": "2026-10-21T10:46:18.148674+00:00",
+  "completed_utc": "2026-10-21T11:41:05.645780+00:00",
+  "timing_rows": 7452,
+  "measured_rows": 6480,
+  "warmup_rows": 972,
+  "timings_sha256": "663511ca471fdf14bf79264348cb686a4101f366cf4e6c38c5adddca4d3374c1",
+  "complete": true,
+  "smoke": false,
+  "correctness_checks": 716,
+  "native_history_checks": 34,
+  "replica_checks": 10,
+  "expected_measured_rows": 6480
+}

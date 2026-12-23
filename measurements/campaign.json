@@ -1,0 +1,48 @@
+{
+  "started_at_utc": "2026-10-21T10:33:56.910912+00:00",
+  "smoke": false,
+  "requested_modules": [
+    "selection",
+    "common",
+    "scaling",
+    "maintenance"
+  ],
+  "status": "completed",
+  "completed_modules": [
+    "selection",
+    "common",
+    "scaling",
+    "maintenance"
+  ],
+  "module_status": {
+    "selection": {
+      "status": "completed",
+      "started_at_utc": "2026-10-21T10:33:56.953173+00:00",
+      "finished_at_utc": "2026-10-21T10:38:20.035757+00:00",
+      "elapsed_seconds": 263.0780000000086,
+      "exit_code": 0
+    },
+    "common": {
+      "status": "completed",
+      "started_at_utc": "2026-10-21T10:38:20.126378+00:00",
+      "finished_at_utc": "2026-10-21T10:46:17.272552+00:00",
+      "elapsed_seconds": 477.14000000001397,
+      "exit_code": 0
+    },
+    "scaling": {
+      "status": "completed",
+      "started_at_utc": "2026-10-21T10:46:17.352285+00:00",
+      "finished_at_utc": "2026-10-21T11:41:06.370744+00:00",
+      "elapsed_seconds": 3289.015000000014,
+      "exit_code": 0
+    },
+    "maintenance": {
+      "status": "completed",
+      "started_at_utc": "2026-10-21T11:41:06.452644+00:00",
+      "finished_at_utc": "2026-10-21T11:52:00.646027+00:00",
+      "elapsed_seconds": 654.1870000000054,
+      "exit_code": 0
+    }
+  },
+  "finished_at_utc": "2026-10-21T11:52:00.702264+00:00"
+}

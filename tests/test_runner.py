@@ -14,7 +14,7 @@ from experiments import run as runner
 ENVIRONMENT_KEYS = (
     'CLICKHOUSE_HOST', 'CLICKHOUSE_PORT', 'CLICKHOUSE_USER', 'CLICKHOUSE_PASSWORD',
     'OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS', 'NUMEXPR_NUM_THREADS',
-    'PYTHONHASHSEED', 'GFORM_SELECTION_DIR', 'GFORM_SELECTION_OVERLAY',
+    'PYTHONHASHSEED', 'ANALYTICS_SELECTION_DIR', 'ANALYTICS_SELECTION_OVERLAY',
 )
 CONNECTION = {
     'CLICKHOUSE_HOST': '127.0.0.1', 'CLICKHOUSE_PORT': '18123',
@@ -44,11 +44,11 @@ class EnvironmentTests(unittest.TestCase):
                 with runner.execution_environment(connection):
                     self.assertEqual(os.environ['CLICKHOUSE_USER'], 'test')
                     self.assertEqual(os.environ['OMP_NUM_THREADS'], '1')
-                    os.environ['GFORM_SELECTION_DIR'] = 'temporary-selection'
+                    os.environ['ANALYTICS_SELECTION_DIR'] = 'temporary-selection'
                 self.assertEqual(environment_snapshot(), before)
                 with self.assertRaisesRegex(RuntimeError, 'test failure'):
                     with runner.execution_environment(connection):
-                        os.environ['GFORM_SELECTION_OVERLAY'] = 'temporary-overlay'
+                        os.environ['ANALYTICS_SELECTION_OVERLAY'] = 'temporary-overlay'
                         raise RuntimeError('test failure')
                 self.assertEqual(environment_snapshot(), before)
 

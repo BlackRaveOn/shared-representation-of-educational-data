@@ -1,0 +1,37 @@
+{
+  "dataset": "ALPACAS",
+  "selected_days": 56,
+  "reference_days": 56,
+  "chosen": {
+    "days": 56,
+    "n": 1386,
+    "auc": 0.6848496220447113,
+    "logloss": 0.6446947319714216,
+    "brier": 0.22654028782830934,
+    "accuracy": 0.6233766233766234,
+    "table_bytes": 6749,
+    "model_bytes": 253,
+    "metadata_bytes": 74,
+    "total_bytes": 7076,
+    "seconds": 0.0033216500014532357,
+    "feasible": true
+  },
+  "reference": {
+    "days": 56,
+    "n": 1386,
+    "auc": 0.6848496220447113,
+    "logloss": 0.6446947319714216,
+    "brier": 0.22654028782830934,
+    "accuracy": 0.6233766233766234,
+    "table_bytes": 6749,
+    "model_bytes": 253,
+    "metadata_bytes": 74,
+    "total_bytes": 7076,
+    "seconds": 0.0033216500014532357,
+    "feasible": true
+  },
+  "test_labels_used": false,
+  "train_n": 1495,
+  "calibration_n": 1386,
+  "training_seed": 700021
+}

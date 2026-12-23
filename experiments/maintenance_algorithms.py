@@ -60,7 +60,7 @@ class Reader:
         for lo in range(0,len(ids),4096):
             chunk=ids[lo:lo+4096]
             result=self.client.query('SELECT eid,is_correct FROM '+self.table+' WHERE eid IN ('+','.join(map(str,chunk))+')',
-                settings={'log_queries':1,'log_comment':'gform_maintenance'})
+                settings={'log_queries':1,'log_comment':'analytics_maintenance'})
             out.update((int(k),int(v)) for k,v in result.result_rows)
             self.queries+=1
             self.engine_rows+=int(result.summary.get('read_rows',0))

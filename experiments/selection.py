@@ -116,7 +116,7 @@ class CatalogNative:
     """Owned immutable generations; one HTTP bundle read per candidate/task."""
     def __init__(self, client, proof_path=None):
         self.c = client
-        self.db = 'gform_selection_' + uuid.uuid4().hex[:12]
+        self.db = 'analytics_selection_' + uuid.uuid4().hex[:12]
         assert not self.c.query(f'EXISTS DATABASE {self.db}').first_row[0]
         self.c.command(f'CREATE DATABASE {self.db} ENGINE=Atomic')
         self.owned = set()
@@ -230,7 +230,7 @@ class CatalogNative:
                 'monitor': a.sum(1)}
 
     def close(self):
-        assert self.db.startswith('gform_selection_')
+        assert self.db.startswith('analytics_selection_')
         self.c.command(f'DROP DATABASE {self.db} SYNC')
 
 

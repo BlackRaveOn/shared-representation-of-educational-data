@@ -1,0 +1,14 @@
+{
+  "module": "maintenance",
+  "started_utc": "2026-10-21T11:41:07.367912+00:00",
+  "completed_utc": "2026-10-21T11:52:00.116065+00:00",
+  "timing_rows": 4140,
+  "measured_rows": 3600,
+  "warmup_rows": 540,
+  "timings_sha256": "f394fa0f760492f6ca1b4e22de2e40ce59647bcc95e59d77eaa4200024d81489",
+  "complete": true,
+  "rows": 4140,
+  "smoke": false,
+  "correctness_mismatches": 0,
+  "all_native_sources_cleaned": true
+}

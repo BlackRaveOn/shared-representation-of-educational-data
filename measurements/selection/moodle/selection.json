@@ -1,0 +1,37 @@
+{
+  "dataset": "Moodle",
+  "selected_days": 28,
+  "reference_days": 28,
+  "chosen": {
+    "days": 28,
+    "n": 690,
+    "auc": 0.9268590116681911,
+    "logloss": 0.16412300414156733,
+    "brier": 0.04297921004439846,
+    "accuracy": 0.9478260869565217,
+    "table_bytes": 11642,
+    "model_bytes": 1321,
+    "metadata_bytes": 74,
+    "total_bytes": 13037,
+    "seconds": 0.005600030004279688,
+    "feasible": true
+  },
+  "reference": {
+    "days": 28,
+    "n": 690,
+    "auc": 0.9268590116681911,
+    "logloss": 0.16412300414156733,
+    "brier": 0.04297921004439846,
+    "accuracy": 0.9478260869565217,
+    "table_bytes": 11642,
+    "model_bytes": 1321,
+    "metadata_bytes": 74,
+    "total_bytes": 13037,
+    "seconds": 0.005600030004279688,
+    "feasible": true
+  },
+  "test_labels_used": false,
+  "train_n": 3237,
+  "calibration_n": 690,
+  "training_seed": 700021
+}

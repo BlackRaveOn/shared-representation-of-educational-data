@@ -1,0 +1,630 @@
+{
+  "MoocRadar_primary": {
+    "observations": 887,
+    "learners": 558,
+    "catalog": {
+      "minimum": 12,
+      "median": 47.0,
+      "maximum": 80
+    },
+    "pooled": {
+      "selected": {
+        "hit5": 0.37993235625704624,
+        "ndcg5": 0.258111377340196,
+        "auc": 0.7477585371919215,
+        "logloss": 0.49899042289749174
+      },
+      "reference": {
+        "hit5": 0.37204058624577224,
+        "ndcg5": 0.25435520623210517,
+        "auc": 0.7477585371919215,
+        "logloss": 0.49899042289749174
+      },
+      "full": {
+        "hit5": 0.36076662908680945,
+        "ndcg5": 0.24885245183144203,
+        "auc": 0.7327391002735566,
+        "logloss": 0.5136937472349578
+      },
+      "popularity": {
+        "hit5": 0.18489289740698986,
+        "ndcg5": 0.09630204206887423
+      },
+      "random": {
+        "hit5": 0.12583393980071964,
+        "ndcg5": 0.07420324545399047
+      }
+    },
+    "per_cut": [
+      {
+        "fold": -1,
+        "cut": "2020-11-16",
+        "n": 240,
+        "learners": 234,
+        "selected": {
+          "hit5": 0.3333333333333333,
+          "ndcg5": 0.21858191300477803,
+          "auc": 0.74459689713927,
+          "logloss": 0.5081473608323369
+        },
+        "reference": {
+          "hit5": 0.325,
+          "ndcg5": 0.2164813756004263,
+          "auc": 0.74459689713927,
+          "logloss": 0.5081473608323369
+        },
+        "class_pass": true,
+        "rank_pass": true
+      },
+      {
+        "fold": -1,
+        "cut": "2020-11-23",
+        "n": 203,
+        "learners": 202,
+        "selected": {
+          "hit5": 0.35467980295566504,
+          "ndcg5": 0.24834496832024872,
+          "auc": 0.7342300556586271,
+          "logloss": 0.48638134626714363
+        },
+        "reference": {
+          "hit5": 0.3448275862068966,
+          "ndcg5": 0.24219617066812396,
+          "auc": 0.7342300556586271,
+          "logloss": 0.48638134626714363
+        },
+        "class_pass": true,
+        "rank_pass": true
+      },
+      {
+        "fold": -1,
+        "cut": "2020-11-30",
+        "n": 235,
+        "learners": 231,
+        "selected": {
+          "hit5": 0.40425531914893614,
+          "ndcg5": 0.2837677106712023,
+          "auc": 0.7141934293097084,
+          "logloss": 0.5227840043806837
+        },
+        "reference": {
+          "hit5": 0.4,
+          "ndcg5": 0.2820458580412426,
+          "auc": 0.7141934293097084,
+          "logloss": 0.5227840043806837
+        },
+        "class_pass": true,
+        "rank_pass": true
+      },
+      {
+        "fold": -1,
+        "cut": "2020-12-07",
+        "n": 209,
+        "learners": 207,
+        "selected": {
+          "hit5": 0.430622009569378,
+          "ndcg5": 0.2841420669993498,
+          "auc": 0.8011864406779661,
+          "logloss": 0.47396882386901185
+        },
+        "reference": {
+          "hit5": 0.42105263157894735,
+          "ndcg5": 0.2785212368347072,
+          "auc": 0.8011864406779661,
+          "logloss": 0.47396882386901185
+        },
+        "class_pass": true,
+        "rank_pass": true
+      }
+    ],
+    "class_pass_cuts": 4,
+    "rank_pass_cuts": 4,
+    "independent": false,
+    "bootstrap": {
+      "unit": "learner",
+      "replicates": 1000,
+      "seed": 530017
+    },
+    "paired_differences": {
+      "auc": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "logloss": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "hit5": {
+        "delta": 0.007891770011274002,
+        "ci95": [
+          0.0,
+          0.01611468675569354
+        ]
+      },
+      "ndcg5": {
+        "delta": 0.0037561711080908444,
+        "ci95": [
+          0.00027279911542645583,
+          0.007587622427667943
+        ]
+      }
+    },
+    "training_seed": 400016,
+    "train_n": 6206,
+    "calibration_n": 651,
+    "class_config": "d28_NS",
+    "rank_config": "d28_N",
+    "reference": {
+      "class": "d28_NS",
+      "rank": "d1_N",
+      "auc": 0.7307952715561411,
+      "logloss": 0.3945538096508766,
+      "hit5": 0.5775729646697388,
+      "ndcg5": 0.5054356564407226,
+      "seconds": 0.02514147000038065
+    },
+    "fresh_local_fitting": true
+  },
+  "MoocRadar_temporal": {
+    "observations": 2445,
+    "learners": 1415,
+    "catalog": {
+      "minimum": 7,
+      "median": 47.0,
+      "maximum": 80
+    },
+    "pooled": {
+      "selected": {
+        "hit5": 0.4507157464212679,
+        "ndcg5": 0.34186629987120554,
+        "auc": 0.721814506557613,
+        "logloss": 0.5284449723504187
+      },
+      "reference": {
+        "hit5": 0.4507157464212679,
+        "ndcg5": 0.34163851425335057,
+        "auc": 0.7208304440710469,
+        "logloss": 0.5310099105047317
+      },
+      "full": {
+        "hit5": 0.43517382413087935,
+        "ndcg5": 0.3297677900494544,
+        "auc": 0.7137298678384455,
+        "logloss": 0.5507096736393815
+      },
+      "popularity": {
+        "hit5": 0.30593047034764825,
+        "ndcg5": 0.16616531433149034
+      },
+      "random": {
+        "hit5": 0.14920064427711785,
+        "ndcg5": 0.08798240003230971
+      }
+    },
+    "per_cut": [
+      {
+        "fold": 0,
+        "cut": "2020-09-14",
+        "n": 150,
+        "learners": 149,
+        "selected": {
+          "hit5": 0.72,
+          "ndcg5": 0.641189292710924,
+          "auc": 0.7596348884381339,
+          "logloss": 0.46776874852791234
+        },
+        "reference": {
+          "hit5": 0.72,
+          "ndcg5": 0.641189292710924,
+          "auc": 0.7262931034482759,
+          "logloss": 0.47836541076172884
+        },
+        "class_pass": true,
+        "rank_pass": true
+      },
+      {
+        "fold": 0,
+        "cut": "2020-09-21",
+        "n": 246,
+        "learners": 245,
+        "selected": {
+          "hit5": 0.6707317073170732,
+          "ndcg5": 0.42062488393426883,
+          "auc": 0.6489861381601558,
+          "logloss": 0.44682217309468397
+        },
+        "reference": {
+          "hit5": 0.6707317073170732,
+          "ndcg5": 0.42027079449226634,
+          "auc": 0.6547714514835606,
+          "logloss": 0.4470532993187007
+        },
+        "class_pass": true,
+        "rank_pass": true
+      },
+      {
+        "fold": 1,
+        "cut": "2020-10-05",
+        "n": 313,
+        "learners": 310,
+        "selected": {
+          "hit5": 0.4057507987220447,
+          "ndcg5": 0.27152220523668447,
+          "auc": 0.6894911504424778,
+          "logloss": 0.6946820099559179
+        },
+        "reference": {
+          "hit5": 0.40894568690095845,
+          "ndcg5": 0.2721183701304113,
+          "auc": 0.6894911504424778,
+          "logloss": 0.6946820099559179
+        },
+        "class_pass": true,
+        "rank_pass": true
+      },
+      {
+        "fold": 1,
+        "cut": "2020-10-12",
+        "n": 319,
+        "learners": 315,
+        "selected": {
+          "hit5": 0.2946708463949843,
+          "ndcg5": 0.1963297826038321,
+          "auc": 0.6968041658158056,
+          "logloss": 0.6518937581575587
+        },
+        "reference": {
+          "hit5": 0.2946708463949843,
+          "ndcg5": 0.1963297826038321,
+          "auc": 0.6968041658158056,
+          "logloss": 0.6518937581575587
+        },
+        "class_pass": true,
+        "rank_pass": true
+      },
+      {
+        "fold": 2,
+        "cut": "2020-10-26",
+        "n": 323,
+        "learners": 319,
+        "selected": {
+          "hit5": 0.25386996904024767,
+          "ndcg5": 0.1783906855057427,
+          "auc": 0.7100136372491721,
+          "logloss": 0.5996704511744834
+        },
+        "reference": {
+          "hit5": 0.25386996904024767,
+          "ndcg5": 0.1783906855057427,
+          "auc": 0.7113773621663745,
+          "logloss": 0.6028017147989106
+        },
+        "class_pass": true,
+        "rank_pass": true
+      },
+      {
+        "fold": 2,
+        "cut": "2020-11-02",
+        "n": 651,
+        "learners": 647,
+        "selected": {
+          "hit5": 0.576036866359447,
+          "ndcg5": 0.5042827303289533,
+          "auc": 0.7398349436392915,
+          "logloss": 0.4181113317150259
+        },
+        "reference": {
+          "hit5": 0.576036866359447,
+          "ndcg5": 0.5042827303289533,
+          "auc": 0.7371267018006148,
+          "logloss": 0.4236620525298105
+        },
+        "class_pass": true,
+        "rank_pass": true
+      },
+      {
+        "fold": 3,
+        "cut": "2020-11-16",
+        "n": 240,
+        "learners": 234,
+        "selected": {
+          "hit5": 0.3333333333333333,
+          "ndcg5": 0.2194163013193533,
+          "auc": 0.74459689713927,
+          "logloss": 0.5081473608323369
+        },
+        "reference": {
+          "hit5": 0.32916666666666666,
+          "ndcg5": 0.2174414729444902,
+          "auc": 0.74459689713927,
+          "logloss": 0.5081473608323369
+        },
+        "class_pass": true,
+        "rank_pass": true
+      },
+      {
+        "fold": 3,
+        "cut": "2020-11-23",
+        "n": 203,
+        "learners": 202,
+        "selected": {
+          "hit5": 0.3497536945812808,
+          "ndcg5": 0.2464392894668766,
+          "auc": 0.7342300556586271,
+          "logloss": 0.48638134626714363
+        },
+        "reference": {
+          "hit5": 0.3497536945812808,
+          "ndcg5": 0.24554041934524076,
+          "auc": 0.7342300556586271,
+          "logloss": 0.48638134626714363
+        },
+        "class_pass": true,
+        "rank_pass": true
+      }
+    ],
+    "class_pass_cuts": 8,
+    "rank_pass_cuts": 8,
+    "independent": false,
+    "bootstrap": {
+      "unit": "learner",
+      "replicates": 1000,
+      "seed": 530017
+    },
+    "paired_differences": {
+      "auc": {
+        "delta": 0.0009840624865661285,
+        "ci95": [
+          -0.0014162442894413679,
+          0.0034561251419014003
+        ]
+      },
+      "logloss": {
+        "delta": -0.0025649381543130234,
+        "ci95": [
+          -0.0041600725529318235,
+          -0.0011150248394810132
+        ]
+      },
+      "hit5": {
+        "delta": 0.0,
+        "ci95": [
+          -0.0021170751323391426,
+          0.00217241098725625
+        ]
+      },
+      "ndcg5": {
+        "delta": 0.00022778561785496976,
+        "ci95": [
+          -0.0007045131851390579,
+          0.0012109749675754218
+        ]
+      }
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "calibration": "2020-08-31",
+        "train_n": 4131,
+        "calibration_n": 64,
+        "validation_n": 396,
+        "chosen": "d7_N__d28_N",
+        "reference": [
+          "d1_N",
+          "d14_N"
+        ],
+        "training_seed": 530017
+      },
+      {
+        "fold": 1,
+        "calibration": "2020-09-21",
+        "train_n": 4426,
+        "calibration_n": 246,
+        "validation_n": 632,
+        "chosen": "d1_NS__d28_NS",
+        "reference": [
+          "d1_NS",
+          "d14_NS"
+        ],
+        "training_seed": 530017
+      },
+      {
+        "fold": 2,
+        "calibration": "2020-10-12",
+        "train_n": 5223,
+        "calibration_n": 319,
+        "validation_n": 974,
+        "chosen": "d28_NS__d28_N",
+        "reference": [
+          "d7_NS",
+          "d28_N"
+        ],
+        "training_seed": 530017
+      },
+      {
+        "fold": 3,
+        "calibration": "2020-11-02",
+        "train_n": 6206,
+        "calibration_n": 651,
+        "validation_n": 443,
+        "chosen": "d28_NS__d28_N",
+        "reference": [
+          "d28_NS",
+          "d7_NS"
+        ],
+        "training_seed": 530017
+      }
+    ],
+    "fresh_local_fitting": true
+  },
+  "ALPACAS": {
+    "dataset": "ALPACAS",
+    "selected_days": 56,
+    "reference_days": 56,
+    "selected": {
+      "n": 1399,
+      "auc": 0.6853174946538276,
+      "logloss": 0.6544820839969048,
+      "brier": 0.23118388789712582,
+      "accuracy": 0.6054324517512509
+    },
+    "reference": {
+      "n": 1399,
+      "auc": 0.6853174946538276,
+      "logloss": 0.6544820839969048,
+      "brier": 0.23118388789712582,
+      "accuracy": 0.6054324517512509
+    },
+    "daily": {
+      "n": 1399,
+      "auc": 0.6684188514897176,
+      "logloss": 0.6987415941855488,
+      "brier": 0.23819087900131852,
+      "accuracy": 0.6354538956397426
+    },
+    "paired_difference": {
+      "resamples": 2000,
+      "valid_resamples": 2000,
+      "seed": 700022,
+      "unit": "published USER_ID cluster, retaining all course participations",
+      "cluster_count": 889,
+      "participation_count": 1399,
+      "identity_note": "Repeated published identifiers are kept together without asserting independently verified person identity.",
+      "auc_selected_minus_reference": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "logloss_selected_minus_reference": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "train_n": 1495,
+    "calibration_n": 1386,
+    "test_n": 1399,
+    "fresh_local_fitting": true,
+    "per_course": {
+      "Accountancy": {
+        "selected": {
+          "n": 723,
+          "auc": 0.6856007633964561,
+          "logloss": 0.6348233947909646,
+          "brier": 0.22176791788877287,
+          "accuracy": 0.6390041493775933
+        },
+        "reference": {
+          "n": 723,
+          "auc": 0.6856007633964561,
+          "logloss": 0.6348233947909646,
+          "brier": 0.22176791788877287,
+          "accuracy": 0.6390041493775933
+        }
+      },
+      "Global economics": {
+        "selected": {
+          "n": 676,
+          "auc": 0.651009676991737,
+          "logloss": 0.6755075755588794,
+          "brier": 0.2412545185421542,
+          "accuracy": 0.5695266272189349
+        },
+        "reference": {
+          "n": 676,
+          "auc": 0.651009676991737,
+          "logloss": 0.6755075755588794,
+          "brier": 0.2412545185421542,
+          "accuracy": 0.5695266272189349
+        }
+      }
+    },
+    "course_prior_baseline": {
+      "n": 1399,
+      "auc": 0.5910775576129906,
+      "logloss": 0.6824144874055256,
+      "brier": 0.24464199370021572,
+      "accuracy": 0.5918513223731237
+    }
+  },
+  "Moodle": {
+    "dataset": "Moodle",
+    "selected_days": 28,
+    "reference_days": 28,
+    "selected": {
+      "n": 1236,
+      "auc": 0.9514985068259386,
+      "logloss": 0.12391762273404976,
+      "brier": 0.03287400223967072,
+      "accuracy": 0.9587378640776699
+    },
+    "reference": {
+      "n": 1236,
+      "auc": 0.9514985068259386,
+      "logloss": 0.12391762273404976,
+      "brier": 0.03287400223967072,
+      "accuracy": 0.9587378640776699
+    },
+    "daily": {
+      "n": 1236,
+      "auc": 0.8439899744027304,
+      "logloss": 0.7577254983128565,
+      "brier": 0.1591107262309951,
+      "accuracy": 0.8090614886731392
+    },
+    "paired_difference": {
+      "resamples": 2000,
+      "valid_resamples": 2000,
+      "seed": 700022,
+      "unit": "participation, stratified by target",
+      "cluster_count": 1236,
+      "participation_count": 1236,
+      "identity_note": "One unique published participant identifier per test-period row.",
+      "auc_selected_minus_reference": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "logloss_selected_minus_reference": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "train_n": 3237,
+    "calibration_n": 690,
+    "test_n": 1236,
+    "fresh_local_fitting": true,
+    "unseen_id_sensitivity": {
+      "n": 1225,
+      "selected": {
+        "n": 1225,
+        "auc": 0.9500318974842592,
+        "logloss": 0.12478689959912945,
+        "brier": 0.03315479314445209,
+        "accuracy": 0.9583673469387755
+      },
+      "reference": {
+        "n": 1225,
+        "auc": 0.9500318974842592,
+        "logloss": 0.12478689959912945,
+        "brier": 0.03315479314445209,
+        "accuracy": 0.9583673469387755
+      }
+    }
+  }
+}

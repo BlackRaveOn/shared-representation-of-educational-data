@@ -1,0 +1,7198 @@
+[
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "base",
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "base",
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 0,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 0,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 0,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 0,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 1,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 1,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 1,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 1,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 2,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 2,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 2,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 2,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          2387
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          2387,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          2387,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "base",
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "base",
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 0,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 0,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 0,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 0,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 1,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 1,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 1,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 1,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 2,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 2,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 2,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "Moodle",
+    "snapshot": "moodle_2025-P1",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 2,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1236
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1236,
+          13
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "base",
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "base",
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 0,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 0,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 0,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 0,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 1,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 1,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 1,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 1,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 2,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 2,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 2,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 2,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          4036
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          4036,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          4036,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "base",
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "base",
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 0,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 0,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 0,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 0,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 1,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 1,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 1,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 1,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 2,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 2,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 2,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 2,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3643
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3643,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3643,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "base",
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "base",
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 0,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 0,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 0,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 0,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 1,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 1,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 1,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 1,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 2,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 2,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 2,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 2,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "prediction": {
+        "shape": [
+          3951
+        ],
+        "max_abs_diff": 0.0
+      },
+      "ranking": {
+        "shape": [
+          3951,
+          5
+        ],
+        "exact": true
+      },
+      "monitor": {
+        "shape": [
+          3951,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "base",
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "base",
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 0,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 0,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 0,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 0,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 0,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 0,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 1,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 1,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 1,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 1,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 1,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 1,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 2,
+    "round": -1,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 2,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 2,
+    "round": -1,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "answer",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "build",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "build",
+    "session": 2,
+    "round": 59,
+    "changed": false,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "separate_selected",
+    "phase": "update",
+    "session": 2,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  },
+  {
+    "dataset": "ALPACAS",
+    "snapshot": "alpacas_2020-21",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "common",
+    "variant": "shared_selected",
+    "phase": "update",
+    "session": 2,
+    "round": 59,
+    "changed": true,
+    "details": {
+      "probability": {
+        "shape": [
+          1399
+        ],
+        "max_abs_diff": 0.0
+      },
+      "monitor": {
+        "shape": [
+          1399,
+          2
+        ],
+        "exact": true
+      }
+    }
+  }
+]

@@ -220,16 +220,16 @@ class JournalTests(unittest.TestCase):
             return maintenance.prepare_case(history, models, cut='2020-02-01')
 
     def test_duplicate_journal_event_rejected(self):
-        action = guarded_action(lambda: self.invalid_case(lambda j: pd.concat([j,j],ignore_index=True)))
-        assert_rejection_at(self, action, 'journal.eid.is_unique')
+        with self.assertRaisesRegex(ValueError, 'distinct existing event'):
+            self.invalid_case(lambda j: pd.concat([j, j], ignore_index=True))
 
     def test_unknown_journal_event_rejected(self):
-        action = guarded_action(lambda: self.invalid_case(lambda j: j.assign(eid=9999)))
-        assert_rejection_at(self, action, 'journal.eid.isin')
+        with self.assertRaisesRegex(ValueError, 'distinct existing event'):
+            self.invalid_case(lambda j: j.assign(eid=9999))
 
     def test_misrouted_journal_participation_rejected(self):
-        action = guarded_action(lambda: self.invalid_case(lambda j: j.assign(qid=1)))
-        assert_rejection_at(self, action, 'joined.qid')
+        with self.assertRaisesRegex(ValueError, 'participation and block'):
+            self.invalid_case(lambda j: j.assign(qid=1))
 
     def test_exhaustive_binary_bounds_and_refinement(self):
         checked = 0
@@ -260,13 +260,10 @@ class JournalTests(unittest.TestCase):
         j={'eid':np.array([0,1]),'gid':np.array([0,0]),'new':np.array([0,1])}
         with self.assertRaises(AssertionError): alg.state(q,j)
 
-    def test_nonbinary_journal_value_is_an_unchecked_precondition(self):
-        # The kernel assumes binary inputs. An invalid value can still yield a feasible sum.
-        q={'N':np.array([3]),'S':np.array([0])}
-        j={'eid':np.array([0]),'gid':np.array([0]),'new':np.array([2])}
-        low,high=alg.bounds(q,alg.state(q,j))
-        np.testing.assert_array_equal(low,[2])
-        np.testing.assert_array_equal(high,[2])
+    def test_nonbinary_journal_value_rejected_before_conversion(self):
+        for value in (2, -1, 0.5, None):
+            with self.subTest(value=value), self.assertRaisesRegex(ValueError, 'binary'):
+                self.invalid_case(lambda j: j.assign(new=value))
 
     def test_class_boundary_requires_refinement_and_rank_ties_are_stable(self):
         cases=[{'key':('u','c'),'ids':np.arange(6),'target':0}]

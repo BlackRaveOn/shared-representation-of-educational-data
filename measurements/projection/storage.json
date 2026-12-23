@@ -1,0 +1,98 @@
+[
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "projection",
+    "variant": "projection",
+    "aggregate_bytes": 60209,
+    "model_bytes": 641,
+    "plan_metadata_bytes": 143,
+    "total_bytes": 60993
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-30",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "projection",
+    "variant": "shared_selected",
+    "aggregate_bytes": 45721,
+    "model_bytes": 641,
+    "plan_metadata_bytes": 69,
+    "total_bytes": 46431
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "projection",
+    "variant": "projection",
+    "aggregate_bytes": 63798,
+    "model_bytes": 641,
+    "plan_metadata_bytes": 143,
+    "total_bytes": 64582
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-23",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "projection",
+    "variant": "shared_selected",
+    "aggregate_bytes": 48441,
+    "model_bytes": 641,
+    "plan_metadata_bytes": 69,
+    "total_bytes": 49151
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "projection",
+    "variant": "projection",
+    "aggregate_bytes": 67780,
+    "model_bytes": 641,
+    "plan_metadata_bytes": 143,
+    "total_bytes": 68564
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-11-16",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "projection",
+    "variant": "shared_selected",
+    "aggregate_bytes": 52002,
+    "model_bytes": 641,
+    "plan_metadata_bytes": 69,
+    "total_bytes": 52712
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "projection",
+    "variant": "projection",
+    "aggregate_bytes": 43401,
+    "model_bytes": 641,
+    "plan_metadata_bytes": 143,
+    "total_bytes": 44185
+  },
+  {
+    "dataset": "MoocRadar",
+    "snapshot": "moocradar_2020-12-07",
+    "factor": 1,
+    "fraction": 1.0,
+    "scenario": "projection",
+    "variant": "shared_selected",
+    "aggregate_bytes": 33489,
+    "model_bytes": 641,
+    "plan_metadata_bytes": 69,
+    "total_bytes": 34199
+  }
+]

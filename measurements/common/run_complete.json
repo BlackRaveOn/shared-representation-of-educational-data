@@ -1,0 +1,14 @@
+{
+  "module": "common",
+  "started_utc": "2026-10-21T10:38:20.890849+00:00",
+  "completed_utc": "2026-10-21T10:46:17.045305+00:00",
+  "timing_rows": 6804,
+  "measured_rows": 6480,
+  "warmup_rows": 324,
+  "timings_sha256": "a17e48f4ab3770dd25584685e56ae597086a6494612552800fefa04a59e297b1",
+  "complete": true,
+  "smoke": false,
+  "correctness_checks": 228,
+  "native_history_checks": 12,
+  "expected_measured_rows": 6480
+}
