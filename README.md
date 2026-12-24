@@ -1,6 +1,6 @@
 # Shared representations of educational data
 
-Experiments for *Constructing a Shared Representation of Educational Data under Joint Analytical Task Requirements*, by Denis S. Vedenskiy, HSE University.
+Experiments for *Adaptive Detail in Shared Data Representations for Educational Analytics*, by Denis S. Vedenskiy, HSE University.
 
 The study compares separate and shared aggregate representations on MoocRadar, ALPACAS, and the Moodle Student Interaction Dataset. It measures storage, construction, query response, and update costs, with additional experiments on representation selection, scaling, and selective maintenance.
 
@@ -20,6 +20,18 @@ The environment file targets the Windows Python 3.11 setup used in the study, in
 
 With `RESULTS = Path('measurements')`, the notebook verifies the SHA-256 checksums in [release.json](measurements/release.json) and recomputes paired means, confidence intervals, storage comparisons, and catalog sensitivity from the recorded trials. It reads the input checks and quality intervals from aggregate reports. Recomputing those reports requires the original datasets.
 
+Additional sections replay the MoocRadar experiments on response-time budgets and correction rates. To analyze just these measurements from the repository root:
+
+```python
+from experiments.selection_budgets import analyze_budgets
+from experiments.correction_rates import summarize as summarize_rates
+
+budgets = analyze_budgets("measurements/budgets")
+rates = summarize_rates("measurements/correction_rates")
+```
+
+The budget analysis returns counts for fixed limits, validation splits and continuous intervals. The correction analysis returns policy means and paired comparisons of selective processing (S) with batch bounds (BB). The notebook reads counts of decisions certified before retrieval from `measurements/correction_rates/checks.json`.
+
 The files in `measurements/` contain trial timings, settings, and aggregate results. They contain no student event records, individual labels, or individual predictions. The notebook leaves these files unchanged.
 
 ### Run from the sources
@@ -30,21 +42,41 @@ Set `RESULTS` to an existing local run directory to validate that run with its o
 
 Download the MoocRadar source files and the Moodle ZIP from the links below before preparing the data. ALPACAS is downloaded by its preparation function. Git ignores local inputs, prepared data, credentials, and new runs under `outputs/`.
 
-The notebook imports the Python functions directly. The four primary modules can also be called from other Python code:
+The notebook imports the Python functions directly. To run the main campaign and the additional experiments from Python after preparing the datasets:
 
 ```python
 from experiments.run import run_experiment
+from experiments.selection_budgets import measure_budgets
+from experiments.correction_rates import run as measure_rates
+from experiments import adaptive, smaller_side, routing, objectives
 
-results = run_experiment(mode="measure", connection_file=".env")
+if __name__ == "__main__":
+    results = run_experiment(mode="measure", connection_file=".env")
+    measure_budgets(results / "budgets", connection_file=".env")
+    measure_rates(results / "correction_rates", connection_file=".env", reference="measurements")
+    adaptive.run(results / "adaptive", "local_data/moodle.zip", connection_file=".env")
+    adaptive.publish(results / "adaptive_publication", "local_data/moodle.zip", connection_file=".env")
+    smaller_side.run(results / "smaller_side", "local_data/moodle.zip", connection_file=".env")
+    routing.run(results / "routing", "local_data/moodle.zip", connection_file=".env")
+    objectives.run(results / "objectives", "local_data/moodle.zip", connection_file=".env")
 ```
 
 `run_experiment` runs each measurement stage in a fresh worker process to isolate it from the notebook kernel. Preparation and analysis execute in the calling Python process. The function returns a `Path` to the completed results and raises an exception on failure.
 
-In a standalone Python script, place the experiment call under `if __name__ == "__main__":` for multiprocessing. Notebook cells can call it directly.
+The notebook runs the sensitivity and adaptive detail experiments at the end of a new full run. Budget measurements recalibrate the catalog. Correction measurements use the fixed models in `measurements/selection/overlay.json` so only the workload changes. Smoke runs skip these additional measurements. Existing runs are replayed only for the measurements present.
+
+To run only these two experiments after preparing MoocRadar, use the same imports and a new output directory for each. The correction experiment uses the published model parameters by default.
+
+```python
+measure_budgets("outputs/budgets", connection_file=".env")
+measure_rates("outputs/correction_rates", connection_file=".env")
+```
+
+Pass those paths to `analyze_budgets` and `summarize_rates` to inspect the new measurements. Each experiment keeps the raw timings, including warm-ups. The summaries exclude warm-ups.
 
 Start ClickHouse before the experiment. To use the bundled service, create `.env` from `.env.example`, set its password, and run `docker compose up -d`.
 
-The same experiment function is available through a command-line entry point:
+The main campaign alone is available through a command-line entry point:
 
 ```sh
 python run_experiments.py measure --connection-file .env --out outputs/campaign
@@ -68,9 +100,103 @@ Percentage reductions for the shared representation relative to separate storage
 | ALPACAS | 49.1% | 30.4% | 49.7% | 44.3% |
 | Moodle | 36.5% | 31.4% | 48.5% | 42.6% |
 
-These values are from the manuscript's measured experiment. The notebook displays the published results by default. Joint enumeration selected the same configuration as independent selection followed by union and took 42.0% longer. At replication factor 50, the maintenance comparison did not establish a response-time benefit of the adaptive policy over batch processing.
+Under the original requirements, joint enumeration selected the same configuration as independent selection followed by union and took 42.0% longer. At replication factor 50, the maintenance comparison did not establish a response-time benefit of the adaptive policy over batch processing.
 
 On ALPACAS, merging identical tables yields the same physical layout as the shared representation. On Moodle, two 28-day counts supply one 56-day total. On MoocRadar, keeping separate monitoring totals but sharing columns is an intermediate layout. The shared representation used 23.4% fewer bytes than this layout. Within their paired comparison the mean batch response, construction and update times were 7.8%, 41.1% and 37.9% lower, respectively. Timing intervals are conditional on the measured workloads and host.
+
+### MoocRadar sensitivity
+
+**Response-time budgets.** Across five calibrations, 400 quality settings and 11 time limits, joint selection found a feasible pair in 17,241 of 22,000 settings. Independent selection followed by union met the limit in 17,102, with the same pair in every such case. The extra 139 cases were sensitive to timing variation. In a separate check, four pairs of timing rounds determined the limit and the plan. The held-out pair confirmed 60 of the 1,635 apparent advantages across the five splits. These settings and splits overlap.
+
+**Correction rates.** Each of three journals per rate covers the same 235 requests. Before retrieving previous outcomes, the bounds certified both the class and the top-five ranking for 705 of 705 requests at a 0.1% replacement probability and 663 of 705 at 20%. They certified all 705 rankings at every rate. A replacement can leave the binary outcome unchanged.
+
+At 50-fold replication, selective retrieval (S) under the decision-only contract took 498.8 ms versus 461.5 ms for bounds followed by batch retrieval (BB) at 5% replacement probability. At 20%, S took 668.0 ms versus 738.3 ms for BB, a 9.5% reduction (paired 95% interval: 8.4% to 10.7%). The reduction varied by journal: -6.9%, 15.7% and 19.5%. These intervals condition on the three fixed journals. Including work after the response, S took 1,171.4 ms versus 738.3 ms at 20%. Total time excludes saving the new version.
+
+## Adaptive detail
+
+The final notebook sections replay the snapshot experiments on MoocRadar and Moodle. Each layout returns exact parent counts. A candidate split adds the group key, boundary event ID and first-half success count. The policy ranks splits by expected prior values saved, assuming independent replacement at 5%. The budget is a fraction of encoded parent bytes, not a limit on compressed table size. The alternatives include largest groups, largest mixed groups, daily bins and a direct-address bit vector. The Moodle flag identifies a submitted attempt, not a passing grade.
+
+The 18-layout sweep and the publication series use journal-side lookup (J): unresolved groups retrieve old values for the named events. The smaller-side comparison (Min) adds group membership to the common history table. In a mixed group with `n` events and `m` replacements, Min retrieves the old values of the named events if `2*m <= n`, otherwise the values of the unchanged events. Homogeneous groups, empty journals and complete replacements require no history. Membership is fixed. Replacement values may be the same as the previous values.
+
+At a 10% encoded budget, the eight plans share the same 60 journals. Parent stores unsplit counts. Mixed splits the largest nonuniform groups. Gain ranks splits by expected reads saved for the chosen rule. Fixed uses the J splits but reads the smaller side. The bitmap stores individual bits. The table shows the total number of old values returned over three journals at a 20% replacement probability.
+
+| Dataset | Replacements | Parent J | Gain J | Parent Min | Mixed Min | Fixed Min | Gain Min |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| MoocRadar | Independent | 3,933 | 3,164 | 3,784 | 3,319 | 3,011 | 3,015 |
+| MoocRadar | Clustered | 3,654 | 2,911 | 2,943 | 2,474 | 2,273 | 2,264 |
+| Moodle | Independent | 21,788 | 20,559 | 21,719 | 21,627 | 20,472 | 20,472 |
+| Moodle | Clustered | 16,433 | 15,355 | 14,825 | 14,536 | 13,744 | 13,744 |
+
+With clustered replacements on Moodle, Gain J retrieved 3.6% more values than Parent Min. Using Min throughout, Gain returned fewer values than Parent and Mixed in all 20 conditions. Against Parent Min, none of the 20 pointwise 95% timing intervals showed a speedup and eight showed a slowdown. The query for unchanged rows can add a scan. Logical reads, engine rows, queries and response time are reported separately. The bitmap was fastest in this comparison and exceeds the 10% budget. Timings are paired only within each series.
+
+To replay only these results without a database:
+
+```python
+from experiments import adaptive, smaller_side
+
+results = adaptive.summarize()
+publication = adaptive.publication_summary()
+lookup = smaller_side.summarize()
+```
+
+For fresh timings, prepare the MoocRadar history and supply the original Moodle ZIP. Each function creates a new directory and uses a temporary database on the local server. Run them sequentially:
+
+```python
+adaptive.run("outputs/adaptive", "local_data/moodle.zip", connection_file=".env")
+adaptive.publish("outputs/adaptive_publication", "local_data/moodle.zip", connection_file=".env")
+smaller_side.run("outputs/smaller_side", "local_data/moodle.zip", connection_file=".env")
+```
+
+The main measurements cover snapshot construction, active part bytes, count response and in-memory state completion. Publication includes an atomic table exchange and synchronous retirement of the old table. The decision audit uses the fixed MoocRadar models and is outside the timers. In each output directory, `design.json` describes inputs and schedules, `timings.jsonl` contains raw rounds, and `run_complete.json` records integrity and completion. The decision checks are in `adaptive/decisions.json`.
+
+## Response-only calibration (Supplement, Section X)
+
+The optional record for a group stores either a split or a 64-bit outcome mask. Both require 12 encoded bytes including the tagged group key. A mask is eligible only when all event IDs in the group have distinct residues modulo 64. Membership is fixed. A changed membership, repeated event ID, non-binary update or stale source version requires separate handling. The layout builder accepts 31-bit group IDs and 32-bit event IDs. The full plans use compact nonnegative group keys as in the two measured windows.
+
+The comparison uses four candidates under a 10% encoded budget: Parent, Split, Mask and Hybrid. Candidate records are ranked for smaller-side retrieval at a planning rate of 5%. The second stage chooses one layout per dataset and one response plan per batch size range from calibration timings. Plans: journal-side lookup (j), smaller-side lookup (min), full-window retrieval and recomputation (array), and a grouped database scan of unchanged rows with client-side addition of the new values (sql). The global bitmap is a reference outside the budget.
+
+Each of three calibration sessions uses 20 measured rounds. Each of four test sessions uses 36. A round pairs variants on each of six workloads: 1, 4, 64 or 512 uniformly sampled rows, independent 20% replacements and clustered 20% replacements. All tests reuse fixed source windows, with distinct calibration and test journal seeds. The test mix weights the six workloads equally. Response includes dispatch and calculation of all parent totals. Completion includes refreshing the in-memory layout. Neither includes publication. The additional warm-up after a checkpoint interruption on MoocRadar is recorded separately in `rewarm.jsonl`. No measured rows were discarded.
+
+Both calibrations chose masks for the layout and selective lookup only for single replacements. For the other five workloads the rule used Array on MoocRadar and SQL on Moodle. Against the best fixed plan, mean response time fell from 3.882 to 3.855 ms on MoocRadar (0.7%, paired 95% interval -0.2% to 1.6%) and from 5.489 to 5.454 ms on Moodle (0.6%, -0.1% to 1.4%). Neither interval excludes zero. Mean time through the in-memory refresh fell from 6.600 to 6.206 ms and from 8.142 to 7.800 ms, respectively. Relative to plan selection using Parent alone, refresh-inclusive time improved on MoocRadar but worsened on Moodle. All 1,728 test journals passed the answer and state checks for all 12 variants.
+
+```python
+from experiments import routing, routing_results
+
+report = routing_results.summarize("measurements/routing")
+```
+
+For new measurements with the same input files:
+
+```python
+routing.run("outputs/routing", "local_data/moodle.zip", connection_file=".env")
+report = routing_results.summarize("outputs/routing")
+```
+
+The analysis reconstructs all choices from calibration rows and checks every test plan against the saved rule. It reports paired timing intervals conditional on that rule. A new calibration can legitimately choose another plan.
+
+## Calibration for each timing objective
+
+The reference version for the paper is `v1.0.0`. Run the notebook with the included measurements to display Tables 9–11 directly and inspect the underlying comparisons.
+
+| Article | Input directory under `measurements/` | Analysis module in `experiments/` |
+| --- | --- | --- |
+| Table 9: correction rates | `correction_rates/` | `correction_rates` |
+| Table 10: smaller-side retrieval | `smaller_side/` | `smaller_side` |
+| Table 11: fixed and adaptive plans | `objectives/` | `objective_results` |
+
+```python
+from experiments import objective_results
+
+study = objective_results.summarize("measurements/objectives")
+```
+
+The two objectives are time to corrected counts (`answer`) and time through the in-memory refresh (`total`). Both exclude publication. This series reuses the windows and journal seeds of `routing/` but measures all 16 layout–plan pairs on each calibration journal. The two series are analyzed separately. Only the answer timings for a given full scan are pooled across layouts in calibration. For each dataset and objective, the static policy chooses one plan and the adaptive policy chooses a plan per size bin. Both use a single layout per window, either Parent or the best of Split, Mask and Hybrid for that policy on the calibration journals.
+
+`choices` contains the frozen layouts and plans. `means` reports milliseconds per journal, including the equal mixture of the six workloads. `contrasts` reports reductions relative to the named baseline with paired 95% block bootstrap intervals. The comparisons within Split, Mask and Hybrid hold storage fixed. A positive reduction favors the variant. If `same_execution` is true, the policies perform equivalent retrieval at the measured endpoint apart from dispatch. The test timings never determine the choice of plan.
+
+When both policies used Mask and were calibrated for total time, switching plans reduced mean time by 6.7% on MoocRadar (95% interval 5.7% to 7.8%) and 17.6% on Moodle (15.0% to 20.9%). With adaptive plans, allowing detail instead of Parent reduced total time by 3.0% on MoocRadar and 0.5% on Moodle. The interval for the latter includes zero. The notebook also recomputes the comparison with detail after omitting each test session in turn.
+
+For a new paired run with prepared inputs, use `objectives.run("outputs/objectives", "local_data/moodle.zip", connection_file=".env")` and pass that directory to `objective_results.summarize`. The two datasets each contribute 360 calibration and 864 test journals. The analysis verifies all 39,228 measured trials including 60 builds and excludes warm-ups.
 
 ## Datasets
 

@@ -1,0 +1,14 @@
+{
+  "MoocRadar": {
+    "source_bytes": 68472,
+    "fixed": 278,
+    "revised": 278,
+    "common": 250
+  },
+  "Moodle": {
+    "source_bytes": 177587,
+    "fixed": 238,
+    "revised": 238,
+    "common": 238
+  }
+}

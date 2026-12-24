@@ -1,0 +1,104 @@
+{
+  "smoke": false,
+  "budget_percent": 10,
+  "prior": 0.05,
+  "bins": [
+    1,
+    8,
+    128,
+    1024
+  ],
+  "cases": [
+    "one",
+    "four",
+    "sixty_four",
+    "five_twelve",
+    "independent",
+    "clustered"
+  ],
+  "fixed_sizes": {
+    "one": 1,
+    "four": 4,
+    "sixty_four": 64,
+    "five_twelve": 512
+  },
+  "replacement_probability": 0.2,
+  "layout_options": [
+    "parent",
+    "split",
+    "mask",
+    "hybrid"
+  ],
+  "calibration": [
+    "parent_j",
+    "parent_min",
+    "split_j",
+    "split_min",
+    "mask_j",
+    "mask_min",
+    "hybrid_j",
+    "hybrid_min",
+    "array",
+    "sql"
+  ],
+  "test": [
+    "joint",
+    "static",
+    "parent_route",
+    "split_route",
+    "mask_route",
+    "hybrid_route",
+    "parent_min",
+    "split_min",
+    "mask_j",
+    "array",
+    "sql",
+    "bitmap"
+  ],
+  "seeds": {
+    "calibration": [
+      217101,
+      217102,
+      217103
+    ],
+    "test": [
+      218101,
+      218102,
+      218103,
+      218104
+    ]
+  },
+  "order_seed": 217000,
+  "warmups": 3,
+  "rounds": {
+    "calibration": 20,
+    "test": 36
+  },
+  "builds": 6,
+  "inputs": {
+    "MoocRadar": {
+      "history": "de254133777c93a1f82b15753c0490e9bf61e08ba79db28ce2eabe0209e8c82c",
+      "overlay": "5118e7afcdbbcbd9ae89d0b39c5752027db930027cdd2c19256b2d6d36bd8368"
+    },
+    "Moodle": {
+      "records_sha256": "9024f63c8c423f073087d0478d8b16305717fb265a00f66a2eca2eb51acffa51"
+    }
+  },
+  "uncertainty": {
+    "method": "Paired circular moving-block bootstrap within each fixed snapshot/session stratum, preserving variant pairing; strata are not resampled",
+    "resamples": 10000,
+    "primary_block_length": 5,
+    "sensitivity_block_lengths": [
+      1,
+      5,
+      10
+    ],
+    "selection_sensitivity_block_lengths": [
+      1,
+      2,
+      5
+    ],
+    "seed": 790024,
+    "scope": "Conditional measurement variability for these fixed data, tasks and hardware; not cross-institution generalization"
+  }
+}

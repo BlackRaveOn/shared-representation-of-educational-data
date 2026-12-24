@@ -1,0 +1,4 @@
+{"kind":"started","reported_timings":false,"utc":"2026-12-24T18:30:39.692605+00:00"}
+{"exception_type":"PermissionError","kind":"technical_failure","utc":"2026-12-24T18:31:26.828847+00:00"}
+{"kind":"resumed","paired_groups":522,"rows":5387,"utc":"2026-12-24T18:32:19.994601+00:00"}
+{"kind":"completed","timing_rows":30814,"utc":"2026-12-24T18:36:46.509411+00:00"}

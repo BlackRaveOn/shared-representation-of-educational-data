@@ -1,0 +1,13 @@
+{
+  "module": "adaptive_publication",
+  "started_utc": "2026-12-24T16:27:01.404534+00:00",
+  "completed_utc": "2026-12-24T16:28:00.609515+00:00",
+  "timing_rows": 1008,
+  "measured_rows": 864,
+  "warmup_rows": 144,
+  "timings_sha256": "f8745b18a46d3cd3b4aeb0ac281028cc1370bbe178c4bcb5d0842f928eb20da3",
+  "complete": true,
+  "smoke": false,
+  "expected_measured_rows": 864,
+  "mismatches": 0
+}

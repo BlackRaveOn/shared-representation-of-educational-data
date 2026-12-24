@@ -1,0 +1,82 @@
+{
+  "storage": {
+    "parent": {
+      "splits": 0,
+      "masks": 0
+    },
+    "split": {
+      "splits": 278,
+      "masks": 0
+    },
+    "mask": {
+      "splits": 0,
+      "masks": 278
+    },
+    "hybrid": {
+      "splits": 4,
+      "masks": 274
+    }
+  },
+  "rules": {
+    "parent_route": {
+      "layout": "parent",
+      "plans": [
+        "array",
+        "array",
+        "array",
+        "array",
+        "array"
+      ]
+    },
+    "split_route": {
+      "layout": "split",
+      "plans": [
+        "array",
+        "array",
+        "array",
+        "array",
+        "array"
+      ]
+    },
+    "mask_route": {
+      "layout": "mask",
+      "plans": [
+        "min",
+        "array",
+        "array",
+        "array",
+        "array"
+      ]
+    },
+    "hybrid_route": {
+      "layout": "hybrid",
+      "plans": [
+        "j",
+        "array",
+        "array",
+        "array",
+        "array"
+      ]
+    },
+    "joint": {
+      "layout": "mask",
+      "plans": [
+        "min",
+        "array",
+        "array",
+        "array",
+        "array"
+      ]
+    },
+    "static": {
+      "layout": "parent",
+      "plans": [
+        "array",
+        "array",
+        "array",
+        "array",
+        "array"
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "module": "smaller_side",
+  "started_utc": "2026-12-24T17:05:54.762829+00:00",
+  "completed_utc": "2026-12-24T17:08:06.486304+00:00",
+  "timing_rows": 11152,
+  "measured_rows": 9696,
+  "warmup_rows": 1456,
+  "timings_sha256": "4764e179f66768b6caa0fa628d877c0cd928efcea8024e0b46f07ae9e8662a97",
+  "complete": true,
+  "smoke": false,
+  "expected_measured_rows": 9696,
+  "mismatches": 0
+}

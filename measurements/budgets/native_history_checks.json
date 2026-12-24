@@ -1,0 +1,82 @@
+[
+  {
+    "table": "primary_cal",
+    "rows": 32727,
+    "columns": [
+      "eid",
+      "qid",
+      "item",
+      "day",
+      "value"
+    ],
+    "ordering": "eid",
+    "serialization": "little-endian uint64, C row-major",
+    "expected_sha256": "815c0da63451f2896ac89cded000a0c8bce1fa45be7c0d29a3dfc0df88394709",
+    "native_sha256": "815c0da63451f2896ac89cded000a0c8bce1fa45be7c0d29a3dfc0df88394709",
+    "ordered_rows_exact": true
+  },
+  {
+    "table": "fold0_cal",
+    "rows": 2351,
+    "columns": [
+      "eid",
+      "qid",
+      "item",
+      "day",
+      "value"
+    ],
+    "ordering": "eid",
+    "serialization": "little-endian uint64, C row-major",
+    "expected_sha256": "68208451b1fb382a6909a3f903c7a7a7bfb73d95b92599a6c06389ba9e101877",
+    "native_sha256": "68208451b1fb382a6909a3f903c7a7a7bfb73d95b92599a6c06389ba9e101877",
+    "ordered_rows_exact": true
+  },
+  {
+    "table": "fold1_cal",
+    "rows": 8874,
+    "columns": [
+      "eid",
+      "qid",
+      "item",
+      "day",
+      "value"
+    ],
+    "ordering": "eid",
+    "serialization": "little-endian uint64, C row-major",
+    "expected_sha256": "bc4d9764bfc8e5ace07be858b5252ffe42be37fc6ed599347a1c17f69f2ebdb5",
+    "native_sha256": "bc4d9764bfc8e5ace07be858b5252ffe42be37fc6ed599347a1c17f69f2ebdb5",
+    "ordered_rows_exact": true
+  },
+  {
+    "table": "fold2_cal",
+    "rows": 26087,
+    "columns": [
+      "eid",
+      "qid",
+      "item",
+      "day",
+      "value"
+    ],
+    "ordering": "eid",
+    "serialization": "little-endian uint64, C row-major",
+    "expected_sha256": "fe70dd5ea28156569cea7968f31d9473fb94d4e03434edc65dc510176e186e40",
+    "native_sha256": "fe70dd5ea28156569cea7968f31d9473fb94d4e03434edc65dc510176e186e40",
+    "ordered_rows_exact": true
+  },
+  {
+    "table": "fold3_cal",
+    "rows": 32727,
+    "columns": [
+      "eid",
+      "qid",
+      "item",
+      "day",
+      "value"
+    ],
+    "ordering": "eid",
+    "serialization": "little-endian uint64, C row-major",
+    "expected_sha256": "815c0da63451f2896ac89cded000a0c8bce1fa45be7c0d29a3dfc0df88394709",
+    "native_sha256": "815c0da63451f2896ac89cded000a0c8bce1fa45be7c0d29a3dfc0df88394709",
+    "ordered_rows_exact": true
+  }
+]

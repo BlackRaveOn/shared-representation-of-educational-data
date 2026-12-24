@@ -1,0 +1,41 @@
+{
+  "history_sha256": "de254133777c93a1f82b15753c0490e9bf61e08ba79db28ce2eabe0209e8c82c",
+  "dates": [
+    "2020-11-02",
+    "2020-08-31",
+    "2020-09-21",
+    "2020-10-12",
+    "2020-11-02"
+  ],
+  "training_seeds": [
+    400016,
+    530017,
+    530017,
+    530017,
+    530017
+  ],
+  "ratios": [
+    0.25,
+    0.35,
+    0.45,
+    0.55,
+    0.65,
+    0.75,
+    0.85,
+    0.95,
+    1.0,
+    1.25,
+    1.5
+  ],
+  "reference": "d1_NS__d1_NS",
+  "rounds": 10,
+  "warmups": 3,
+  "order_seed": 790041,
+  "folds": [
+    "moocradar_primary",
+    "moocradar_temporal/fold0",
+    "moocradar_temporal/fold1",
+    "moocradar_temporal/fold2",
+    "moocradar_temporal/fold3"
+  ]
+}

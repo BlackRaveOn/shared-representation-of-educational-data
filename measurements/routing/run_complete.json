@@ -1,0 +1,13 @@
+{
+  "module": "routing",
+  "started_utc": "2026-12-24T18:30:39.692605+00:00",
+  "completed_utc": "2026-12-24T18:36:46.472398+00:00",
+  "timing_rows": 30814,
+  "measured_rows": 27996,
+  "warmup_rows": 2818,
+  "timings_sha256": "021cb61aa0ad08a466790e71233e529d5a7d80d34f6446f26167a4d7efb4b85b",
+  "complete": true,
+  "smoke": false,
+  "expected_measured_rows": 27996,
+  "mismatches": 0
+}

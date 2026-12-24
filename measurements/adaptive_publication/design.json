@@ -1,0 +1,35 @@
+{
+  "methods": [
+    "base",
+    "daily",
+    "bitmap",
+    "largest10",
+    "mixed10",
+    "gain10"
+  ],
+  "rates": [
+    0.05,
+    0.2
+  ],
+  "scenarios": [
+    "independent",
+    "clustered"
+  ],
+  "seeds": [
+    113001,
+    113002,
+    113003
+  ],
+  "rounds": 6,
+  "warmups": 1,
+  "order_seed": 113012,
+  "inputs": {
+    "MoocRadar": {
+      "history": "de254133777c93a1f82b15753c0490e9bf61e08ba79db28ce2eabe0209e8c82c",
+      "overlay": "5118e7afcdbbcbd9ae89d0b39c5752027db930027cdd2c19256b2d6d36bd8368"
+    },
+    "Moodle": {
+      "records_sha256": "9024f63c8c423f073087d0478d8b16305717fb265a00f66a2eca2eb51acffa51"
+    }
+  }
+}

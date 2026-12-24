@@ -1,0 +1,86 @@
+{
+  "smoke": false,
+  "budgets": [
+    5,
+    10,
+    20,
+    30,
+    50
+  ],
+  "methods": [
+    "base",
+    "daily",
+    "bitmap",
+    "largest5",
+    "mixed5",
+    "gain5",
+    "largest10",
+    "mixed10",
+    "gain10",
+    "largest20",
+    "mixed20",
+    "gain20",
+    "largest30",
+    "mixed30",
+    "gain30",
+    "largest50",
+    "mixed50",
+    "gain50"
+  ],
+  "prior": 0.05,
+  "rates": [
+    0.001,
+    0.01,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "scenarios": [
+    "independent",
+    "clustered"
+  ],
+  "seeds": [
+    113001,
+    113002,
+    113003
+  ],
+  "order_seed": 113011,
+  "build_rounds": 6,
+  "build_warmups": 1,
+  "rounds": 20,
+  "warmups": 3,
+  "inputs": {
+    "MoocRadar": {
+      "events": 10864,
+      "groups": 2786,
+      "domain": 898933,
+      "positives": 8299,
+      "history": "de254133777c93a1f82b15753c0490e9bf61e08ba79db28ce2eabe0209e8c82c",
+      "overlay": "5118e7afcdbbcbd9ae89d0b39c5752027db930027cdd2c19256b2d6d36bd8368"
+    },
+    "Moodle": {
+      "events": 36428,
+      "groups": 2382,
+      "domain": 345588,
+      "positives": 3206,
+      "records_sha256": "9024f63c8c423f073087d0478d8b16305717fb265a00f66a2eca2eb51acffa51"
+    }
+  },
+  "uncertainty": {
+    "method": "Paired circular moving-block bootstrap within each fixed snapshot/session stratum, preserving variant pairing; strata are not resampled",
+    "resamples": 10000,
+    "primary_block_length": 5,
+    "sensitivity_block_lengths": [
+      1,
+      5,
+      10
+    ],
+    "selection_sensitivity_block_lengths": [
+      1,
+      2,
+      5
+    ],
+    "seed": 790024,
+    "scope": "Conditional measurement variability for these fixed data, tasks and hardware; not cross-institution generalization"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "module": "correction_rates",
+  "started_utc": "2026-12-24T14:24:09.983414+00:00",
+  "completed_utc": "2026-12-24T15:16:09.384447+00:00",
+  "timing_rows": 12420,
+  "measured_rows": 10800,
+  "warmup_rows": 1620,
+  "timings_sha256": "30eed1848a6d79dbac1e0e9de36b9e596ceb3edb96d0c54afffc9e4a2fb0b766",
+  "complete": true,
+  "smoke": false,
+  "expected_measured_rows": 10800,
+  "correctness_mismatches": 0,
+  "all_native_sources_cleaned": true
+}

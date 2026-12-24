@@ -46,7 +46,15 @@ def save(path, value):
         stream.write('\n')
         stream.flush()
         os.fsync(stream.fileno())
-    tmp.replace(path)
+    # On Windows, a concurrent reader can briefly block replacement of a checkpoint.
+    for delay in (.01, .05, .2, .5, 1.0, None):
+        try:
+            tmp.replace(path)
+            return
+        except PermissionError:
+            if delay is None:
+                raise
+            time.sleep(delay)
 
 
 def connect():

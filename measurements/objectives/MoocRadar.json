@@ -1,0 +1,204 @@
+{
+  "storage": {
+    "parent": {
+      "splits": 0,
+      "masks": 0
+    },
+    "split": {
+      "splits": 278,
+      "masks": 0
+    },
+    "mask": {
+      "splits": 0,
+      "masks": 278
+    },
+    "hybrid": {
+      "splits": 4,
+      "masks": 274
+    }
+  },
+  "rules": {
+    "answer_parent_static": {
+      "layout": "parent",
+      "plans": [
+        "array",
+        "array",
+        "array",
+        "array",
+        "array"
+      ],
+      "fixed": "array"
+    },
+    "answer_parent_adaptive": {
+      "layout": "parent",
+      "plans": [
+        "array",
+        "array",
+        "array",
+        "array",
+        "array"
+      ]
+    },
+    "answer_split_static": {
+      "layout": "split",
+      "plans": [
+        "array",
+        "array",
+        "array",
+        "array",
+        "array"
+      ],
+      "fixed": "array"
+    },
+    "answer_split_adaptive": {
+      "layout": "split",
+      "plans": [
+        "array",
+        "array",
+        "array",
+        "array",
+        "array"
+      ]
+    },
+    "answer_mask_static": {
+      "layout": "mask",
+      "plans": [
+        "array",
+        "array",
+        "array",
+        "array",
+        "array"
+      ],
+      "fixed": "array"
+    },
+    "answer_mask_adaptive": {
+      "layout": "mask",
+      "plans": [
+        "min",
+        "array",
+        "array",
+        "array",
+        "array"
+      ]
+    },
+    "answer_hybrid_static": {
+      "layout": "hybrid",
+      "plans": [
+        "array",
+        "array",
+        "array",
+        "array",
+        "array"
+      ],
+      "fixed": "array"
+    },
+    "answer_hybrid_adaptive": {
+      "layout": "hybrid",
+      "plans": [
+        "min",
+        "array",
+        "array",
+        "array",
+        "array"
+      ]
+    },
+    "total_parent_static": {
+      "layout": "parent",
+      "plans": [
+        "array",
+        "array",
+        "array",
+        "array",
+        "array"
+      ],
+      "fixed": "array"
+    },
+    "total_parent_adaptive": {
+      "layout": "parent",
+      "plans": [
+        "min",
+        "j",
+        "j",
+        "array",
+        "array"
+      ]
+    },
+    "total_split_static": {
+      "layout": "split",
+      "plans": [
+        "j",
+        "j",
+        "j",
+        "j",
+        "j"
+      ],
+      "fixed": "j"
+    },
+    "total_split_adaptive": {
+      "layout": "split",
+      "plans": [
+        "j",
+        "min",
+        "j",
+        "j",
+        "j"
+      ]
+    },
+    "total_mask_static": {
+      "layout": "mask",
+      "plans": [
+        "j",
+        "j",
+        "j",
+        "j",
+        "j"
+      ],
+      "fixed": "j"
+    },
+    "total_mask_adaptive": {
+      "layout": "mask",
+      "plans": [
+        "min",
+        "j",
+        "j",
+        "j",
+        "array"
+      ]
+    },
+    "total_hybrid_static": {
+      "layout": "hybrid",
+      "plans": [
+        "j",
+        "j",
+        "j",
+        "j",
+        "j"
+      ],
+      "fixed": "j"
+    },
+    "total_hybrid_adaptive": {
+      "layout": "hybrid",
+      "plans": [
+        "min",
+        "min",
+        "j",
+        "j",
+        "j"
+      ]
+    }
+  },
+  "winners": {
+    "answer": {
+      "static_parent": "answer_parent_static",
+      "static_detail": "answer_split_static",
+      "adaptive_parent": "answer_parent_adaptive",
+      "adaptive_detail": "answer_hybrid_adaptive"
+    },
+    "total": {
+      "static_parent": "total_parent_static",
+      "static_detail": "total_mask_static",
+      "adaptive_parent": "total_parent_adaptive",
+      "adaptive_detail": "total_mask_adaptive"
+    }
+  }
+}

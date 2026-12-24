@@ -1,0 +1,229 @@
+{
+  "read_fixed": 0.005192736733379202,
+  "read_per_value": 2.5376854286527993e-06,
+  "check_per_case": 6.954224269979575e-06,
+  "calibration_cut": "2020-11-02",
+  "calibration_population": 651,
+  "check_seconds": [
+    0.004179899999144254,
+    0.004263900000296417,
+    0.004017600000224775,
+    0.00375019999955839,
+    0.003685199999381439,
+    0.0047904999992169905,
+    0.005873200001587975
+  ],
+  "historical_reads": [
+    {
+      "size": 128,
+      "repeat": 0,
+      "warmup": true,
+      "seconds": 0.006844200001069112,
+      "batches": 1
+    },
+    {
+      "size": 128,
+      "repeat": 1,
+      "warmup": false,
+      "seconds": 0.005366900000808528,
+      "batches": 1
+    },
+    {
+      "size": 128,
+      "repeat": 2,
+      "warmup": false,
+      "seconds": 0.0061238999987836,
+      "batches": 1
+    },
+    {
+      "size": 128,
+      "repeat": 3,
+      "warmup": false,
+      "seconds": 0.005659300000843359,
+      "batches": 1
+    },
+    {
+      "size": 128,
+      "repeat": 4,
+      "warmup": false,
+      "seconds": 0.005062700000053155,
+      "batches": 1
+    },
+    {
+      "size": 128,
+      "repeat": 5,
+      "warmup": false,
+      "seconds": 0.004965299998730188,
+      "batches": 1
+    },
+    {
+      "size": 512,
+      "repeat": 0,
+      "warmup": true,
+      "seconds": 0.00840050000078918,
+      "batches": 1
+    },
+    {
+      "size": 512,
+      "repeat": 1,
+      "warmup": false,
+      "seconds": 0.006554800000230898,
+      "batches": 1
+    },
+    {
+      "size": 512,
+      "repeat": 2,
+      "warmup": false,
+      "seconds": 0.006232900001123198,
+      "batches": 1
+    },
+    {
+      "size": 512,
+      "repeat": 3,
+      "warmup": false,
+      "seconds": 0.0068240999989939155,
+      "batches": 1
+    },
+    {
+      "size": 512,
+      "repeat": 4,
+      "warmup": false,
+      "seconds": 0.006603199999517528,
+      "batches": 1
+    },
+    {
+      "size": 512,
+      "repeat": 5,
+      "warmup": false,
+      "seconds": 0.006514099999549217,
+      "batches": 1
+    },
+    {
+      "size": 1024,
+      "repeat": 0,
+      "warmup": true,
+      "seconds": 0.008993999999802327,
+      "batches": 1
+    },
+    {
+      "size": 1024,
+      "repeat": 1,
+      "warmup": false,
+      "seconds": 0.007743400001345435,
+      "batches": 1
+    },
+    {
+      "size": 1024,
+      "repeat": 2,
+      "warmup": false,
+      "seconds": 0.008015299999897252,
+      "batches": 1
+    },
+    {
+      "size": 1024,
+      "repeat": 3,
+      "warmup": false,
+      "seconds": 0.008858400000463007,
+      "batches": 1
+    },
+    {
+      "size": 1024,
+      "repeat": 4,
+      "warmup": false,
+      "seconds": 0.007912700000815676,
+      "batches": 1
+    },
+    {
+      "size": 1024,
+      "repeat": 5,
+      "warmup": false,
+      "seconds": 0.007615300000907155,
+      "batches": 1
+    },
+    {
+      "size": 4096,
+      "repeat": 0,
+      "warmup": true,
+      "seconds": 0.02497419999963313,
+      "batches": 1
+    },
+    {
+      "size": 4096,
+      "repeat": 1,
+      "warmup": false,
+      "seconds": 0.023388300000078743,
+      "batches": 1
+    },
+    {
+      "size": 4096,
+      "repeat": 2,
+      "warmup": false,
+      "seconds": 0.016302900001392118,
+      "batches": 1
+    },
+    {
+      "size": 4096,
+      "repeat": 3,
+      "warmup": false,
+      "seconds": 0.018608700000186218,
+      "batches": 1
+    },
+    {
+      "size": 4096,
+      "repeat": 4,
+      "warmup": false,
+      "seconds": 0.01804919999995036,
+      "batches": 1
+    },
+    {
+      "size": 4096,
+      "repeat": 5,
+      "warmup": false,
+      "seconds": 0.016541099999813014,
+      "batches": 1
+    },
+    {
+      "size": 8192,
+      "repeat": 0,
+      "warmup": true,
+      "seconds": 0.03245660000175121,
+      "batches": 2
+    },
+    {
+      "size": 8192,
+      "repeat": 1,
+      "warmup": false,
+      "seconds": 0.03220519999922544,
+      "batches": 2
+    },
+    {
+      "size": 8192,
+      "repeat": 2,
+      "warmup": false,
+      "seconds": 0.028984200000195415,
+      "batches": 2
+    },
+    {
+      "size": 8192,
+      "repeat": 3,
+      "warmup": false,
+      "seconds": 0.031064900000274065,
+      "batches": 2
+    },
+    {
+      "size": 8192,
+      "repeat": 4,
+      "warmup": false,
+      "seconds": 0.02992639999865787,
+      "batches": 2
+    },
+    {
+      "size": 8192,
+      "repeat": 5,
+      "warmup": false,
+      "seconds": 0.029380600000877166,
+      "batches": 2
+    }
+  ],
+  "selection_rule": "nonnegative read-cost fit and 75th-percentile per-query check cost; calibration data only"
+}

@@ -1,0 +1,57 @@
+{
+  "smoke": false,
+  "snapshot": "2020-11-30",
+  "order_seed": 790610,
+  "factors": [
+    1,
+    10,
+    50
+  ],
+  "rates": [
+    0.001,
+    0.01,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "rounds": 20,
+  "warmups": 3,
+  "seeds": [
+    790601,
+    790602,
+    790603
+  ],
+  "inputs": {
+    "history": "de254133777c93a1f82b15753c0490e9bf61e08ba79db28ce2eabe0209e8c82c",
+    "overlay": "5118e7afcdbbcbd9ae89d0b39c5752027db930027cdd2c19256b2d6d36bd8368"
+  },
+  "policies": {
+    "B": "full_update",
+    "BB": "bounds_batch",
+    "S": "selective",
+    "A": "adaptive"
+  },
+  "contracts": {
+    "D": "decisions",
+    "DM": "decisions_monitor",
+    "PM": "numeric_monitor"
+  },
+  "sampling": "Nested Bernoulli journals, independent replacement bits including no-ops",
+  "uncertainty": {
+    "method": "Paired circular moving-block bootstrap within each fixed snapshot/session stratum, preserving variant pairing; strata are not resampled",
+    "resamples": 10000,
+    "primary_block_length": 5,
+    "sensitivity_block_lengths": [
+      1,
+      5,
+      10
+    ],
+    "selection_sensitivity_block_lengths": [
+      1,
+      2,
+      5
+    ],
+    "seed": 790024,
+    "scope": "Conditional measurement variability for these fixed data, tasks and hardware; not cross-institution generalization"
+  }
+}

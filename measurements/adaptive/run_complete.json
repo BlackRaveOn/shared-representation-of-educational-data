@@ -1,0 +1,13 @@
+{
+  "module": "adaptive",
+  "started_utc": "2026-12-24T16:21:36.933255+00:00",
+  "completed_utc": "2026-12-24T16:26:43.322100+00:00",
+  "timing_rows": 25092,
+  "measured_rows": 21816,
+  "warmup_rows": 3276,
+  "timings_sha256": "d7f11d2ff6a1dd0badfd15604bb32aca554cfcc5372de2e5b612c939f994d50c",
+  "complete": true,
+  "smoke": false,
+  "expected_measured_rows": 21816,
+  "mismatches": 0
+}

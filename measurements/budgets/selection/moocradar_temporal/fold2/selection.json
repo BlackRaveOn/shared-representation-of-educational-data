@@ -1,0 +1,49 @@
+{
+  "chosen": {
+    "id": "d28_NS__d28_N",
+    "class": "d28_NS",
+    "rank": "d28_N",
+    "physical_days": 28,
+    "table_bytes": 9031,
+    "model_bytes": 639,
+    "metadata_bytes": 69,
+    "total_bytes": 9739,
+    "auc": 0.6990504390443127,
+    "logloss": 0.5978636849924032,
+    "hit5": 0.30094043887147337,
+    "ndcg5": 0.19923262298654018,
+    "seconds": 0.008477090000087627
+  },
+  "union": {
+    "id": "d28_NS__d28_N",
+    "class": "d28_NS",
+    "rank": "d28_N",
+    "physical_days": 28,
+    "table_bytes": 9031,
+    "model_bytes": 639,
+    "metadata_bytes": 69,
+    "total_bytes": 9739,
+    "auc": 0.6990504390443127,
+    "logloss": 0.5978636849924032,
+    "hit5": 0.30094043887147337,
+    "ndcg5": 0.19923262298654018,
+    "seconds": 0.008477090000087627
+  },
+  "union_feasible": true,
+  "feasible_pairs": 24,
+  "reference": {
+    "class": "d7_NS",
+    "rank": "d28_N",
+    "auc": 0.6996120073514397,
+    "logloss": 0.5964233476518997,
+    "hit5": 0.30094043887147337,
+    "ndcg5": 0.19923262298654018,
+    "seconds": 0.032162149999930986
+  },
+  "population": 319,
+  "cut": "fold2_cal",
+  "test_labels_used": false,
+  "physical_catalog": "One combined count/success table at finest requested day interval",
+  "candidate_count": 64,
+  "oracle_checks": 832
+}

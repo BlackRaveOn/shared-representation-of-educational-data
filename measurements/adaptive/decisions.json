@@ -1,0 +1,5402 @@
+[
+  {
+    "variant": "base",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 232,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 218,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 219,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 220,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 230,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 224,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 224,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "base",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 222,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 232,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 218,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 219,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 220,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 230,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 224,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 224,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "daily",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 222,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "bitmap",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 232,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 218,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 219,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 220,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 230,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest5",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 222,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 233,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 219,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 219,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 220,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 230,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed5",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 223,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 232,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 220,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 219,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 220,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 230,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 224,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain5",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 223,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 233,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 221,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 219,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 220,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 230,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest10",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 223,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 233,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 221,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 219,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 220,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 230,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed10",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 223,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 232,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 220,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 219,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 220,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 230,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain10",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 223,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 233,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 221,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 219,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 221,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 230,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest20",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 223,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 233,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 221,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 219,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 221,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 230,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed20",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 223,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 232,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 221,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 220,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 221,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 230,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain20",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 233,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 221,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 221,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 221,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 230,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest30",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 223,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 233,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 223,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 221,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 221,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 230,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed30",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 232,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 223,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 222,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 222,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 230,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain30",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 233,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 224,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 226,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 221,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 221,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 230,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "largest50",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 233,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 222,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 222,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 230,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "mixed50",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 233,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 222,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "independent",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "independent",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "independent",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "independent",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 227,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "independent",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 222,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113001,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113001,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113001,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113002,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113002,
+    "requests": 235,
+    "both": 234,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113002,
+    "requests": 235,
+    "both": 230,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113002,
+    "requests": 235,
+    "both": 228,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "clustered",
+    "rate": 0.001,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "clustered",
+    "rate": 0.01,
+    "seed": 113003,
+    "requests": 235,
+    "both": 235,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "clustered",
+    "rate": 0.05,
+    "seed": 113003,
+    "requests": 235,
+    "both": 231,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "clustered",
+    "rate": 0.1,
+    "seed": 113003,
+    "requests": 235,
+    "both": 229,
+    "ranking": 235,
+    "mismatches": 0
+  },
+  {
+    "variant": "gain50",
+    "scenario": "clustered",
+    "rate": 0.2,
+    "seed": 113003,
+    "requests": 235,
+    "both": 225,
+    "ranking": 235,
+    "mismatches": 0
+  }
+]
