@@ -3,7 +3,7 @@ import unittest
 
 import pandas as pd
 
-from experiments import objectives
+from experiments import objective_results, objectives, routing
 
 
 def calibration():
@@ -56,3 +56,27 @@ class ObjectiveTests(unittest.TestCase):
                     objectives.select(invalid)
                 with self.assertRaises(ValueError):
                     objectives.winners(invalid, rules)
+
+    def test_slow_pairs_preserve_workload_weights(self):
+        names = {'static_detail': 'fixed', 'adaptive_detail': 'adaptive'}
+        choices = {'Moodle': {'winners': {goal: names for goal in objectives.TIMERS}}}
+        rows = []
+        for i, case in enumerate(routing.CASES):
+            for k in range(2):
+                slow = (i, k) == (0, 0)
+                for variant in names.values():
+                    ms = 10 if i == 0 else 4
+                    if slow:
+                        ms = 101 if variant == 'adaptive' else 1
+                    rows.append(dict(dataset='Moodle', case=case, session=0, round=k, seed=2*i+k,
+                                     variant=variant, seconds=ms/1000, total_seconds=ms/1000))
+        data = pd.DataFrame(rows)
+        full, check = objective_results.latency_summary(data, choices)[:2]
+        self.assertEqual(full['pairs'], 12)
+        self.assertEqual(check['pairs'], 11)
+        self.assertAlmostEqual(check['fixed_mean_ms'], 5.0)
+        self.assertAlmostEqual(check['adaptive_mean_ms'], 5.0)
+        self.assertAlmostEqual(check['fixed_p95_ms'], 7.0)
+        self.assertAlmostEqual(check['adaptive_median_ms'], 4.0)
+        with self.assertRaises(ValueError):
+            objective_results.latency_summary(data.iloc[1:], choices)

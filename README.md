@@ -176,7 +176,7 @@ The analysis reconstructs all choices from calibration rows and checks every tes
 
 ## Calibration for each timing objective
 
-The reference version for the paper is `v1.0.0`. Run the notebook with the included measurements to display Tables 9–11 directly and inspect the underlying comparisons.
+Run the notebook with the included measurements to display Tables 9–11 and Supplement Table 33 directly and inspect the underlying comparisons.
 
 | Article | Input directory under `measurements/` | Analysis module in `experiments/` |
 | --- | --- | --- |
@@ -197,6 +197,12 @@ The two objectives are time to corrected counts (`answer`) and time through the 
 When both policies used Mask and were calibrated for total time, switching plans reduced mean time by 6.7% on MoocRadar (95% interval 5.7% to 7.8%) and 17.6% on Moodle (15.0% to 20.9%). With adaptive plans, allowing detail instead of Parent reduced total time by 3.0% on MoocRadar and 0.5% on Moodle. The interval for the latter includes zero. The notebook also recomputes the comparison with detail after omitting each test session in turn.
 
 For a new paired run with prepared inputs, use `objectives.run("outputs/objectives", "local_data/moodle.zip", connection_file=".env")` and pass that directory to `objective_results.summarize`. The two datasets each contribute 360 calibration and 864 test journals. The analysis verifies all 39,228 measured trials including 60 builds and excludes warm-ups.
+
+### Latency and sensitivity to slow observations
+
+The supplementary material accompanying the article reports the full protocol, frozen plans, per-workload estimates and sensitivity checks. The final notebook section uses `study["latency"]` to reproduce Table 33 from the paired test journals. No additional database run is needed.
+
+On Moodle the mean response time reduction was 4.8% with all 864 pairs. Two pairs accounted for 85.2% of the summed difference. Omitting both observations in any pair with a time above 100 ms reduced the estimate to 0.7%. Neither the median nor the 95th percentile improved. Applying the same check separately to time through the refresh removed two different pairs and changed the reduction from 17.6% to 15.3%. The primary results keep all pairs.
 
 ## Datasets
 

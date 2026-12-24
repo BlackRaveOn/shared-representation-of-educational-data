@@ -91,6 +91,40 @@ def _agreement(a, b, buckets, objective):
     return dict(same_layout=same_layout, same_plan=same_plan, same_execution=same_execution)
 
 
+def latency_summary(test, choices, threshold_ms=100.0):
+    """Describe paired journal latencies. Only the sensitivity rows omit slow pairs."""
+    summaries = []
+    for dataset, frame in test.groupby('dataset'):
+        for goal, timer in ob.TIMERS.items():
+            selected = choices[dataset]['winners'][goal]
+            labels = [selected[key] for key in ('static_detail', 'adaptive_detail')]
+            index = ['session', 'round', 'case', 'seed']
+            paired = frame.loc[frame.variant.isin(labels)].pivot(
+                index=index, columns='variant', values=timer).reindex(columns=labels) * 1000
+            if len(paired) != len(frame[index].drop_duplicates()) or paired.isna().any().any():
+                raise ValueError('Missing timing for one member of a journal pair')
+            paired.columns = ['fixed', 'adaptive']
+            slow = paired.max(axis=1) > threshold_ms
+            gap = paired.fixed - paired.adaptive
+            share = 100 * gap[slow].sum() / gap.sum() if gap.sum() else None
+            for sample, part in [('all', paired), ('sensitivity', paired[~slow])]:
+                if sample == 'sensitivity' and not slow.any():
+                    continue
+                workloads = part.groupby(level='case').mean()
+                if len(workloads) != len(rt.CASES):
+                    raise ValueError('At least one workload is missing after pair removal')
+                means = workloads.mean()
+                row = dict(dataset=dataset, objective=goal, sample=sample, pairs=len(part),
+                           reduction_pct=100 * (1 - means.adaptive / means.fixed),
+                           slow_pairs=int(slow.sum()), gap_share_pct=share)
+                for policy in part.columns:
+                    row[policy + '_mean_ms'] = means[policy]
+                    row[policy + '_median_ms'] = part[policy].median()
+                    row[policy + '_p95_ms'] = part[policy].quantile(.95, interpolation='linear')
+                summaries.append(row)
+    return summaries
+
+
 def summarize(path='measurements/objectives'):
     """Pair rounds within sessions, giving each workload one sixth of the mix."""
     test, choices, uncertainty = verify(path)
@@ -120,4 +154,5 @@ def summarize(path='measurements/objectives'):
                     agreement = _agreement(rules[a], rules[b], buckets, objective)
                     contrasts.append(dict(cache[a, b], **labels, timer=timer, baseline=baseline,
                                           variant=variant, baseline_id=a, variant_id=b, **agreement))
-    return dict(choices=choices, means=means, contrasts=contrasts)
+    return dict(choices=choices, means=means, contrasts=contrasts,
+                latency=latency_summary(test, choices))
