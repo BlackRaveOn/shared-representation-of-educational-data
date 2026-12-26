@@ -1,4 +1,4 @@
-# Constructing and Maintaining a Shared Data Representation for Educational Analytics
+# A Method for Selecting and Maintaining a Shared Data Representation in Educational Analytics
 
 Reproducibility materials for the article by Denis S. Vedenskiy and Sergey A. Slastnikov, HSE University.
 
