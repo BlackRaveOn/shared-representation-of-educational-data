@@ -31,10 +31,15 @@ def _costs(data):
     for objective, timer in TIMERS.items():
         frame = totals[timer].copy()
         if objective == 'answer':
-            # Neither scan uses the layout before the answer. Pool the four
-            # replicates only at this endpoint; completion always depends on layout.
+            # Only pool identical pre-answer code paths. The control builds
+            # group sizes during the Parent scan, unlike the detailed layouts.
+            layouts = rt.LAYOUTS
+            if 'single_pass_parent' in data:
+                if not data.single_pass_parent.eq(True).all():
+                    raise ValueError('Mixed scan protocols')
+                layouts = layouts[1:]
             for plan in ('array', 'sql'):
-                keys = [f'{layout}_{plan}' for layout in rt.LAYOUTS]
+                keys = [f'{layout}_{plan}' for layout in layouts]
                 pooled = frame[keys].mean(axis=1)
                 for key in keys:
                     frame[key] = pooled
@@ -74,7 +79,8 @@ def winners(calibration, rules):
     return choices
 
 
-def run(out, moodle_zip, connection_file=None, *, reference='measurements', history_path=None, smoke=False):
+def run(out, moodle_zip, connection_file=None, *, reference='measurements', history_path=None,
+        smoke=False, single_pass=False):
     """Use exactly the same windows, seeds, bins and timer boundaries as routing."""
     return rt.run(out, moodle_zip, connection_file, reference=reference, history_path=history_path,
-                  smoke=smoke, compare_objectives=True)
+                  smoke=smoke, compare_objectives=True, single_pass=single_pass)

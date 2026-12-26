@@ -28,6 +28,20 @@ def calibration():
 
 
 class ObjectiveTests(unittest.TestCase):
+    def test_control_keeps_parent_scan_timings_separate(self):
+        data = calibration().assign(single_pass_parent=True)
+        rules = objectives.select(data)
+        data.loc[data.variant == 'parent_array', ['seconds', 'total_seconds']] = 40
+        changed = objectives.select(data)
+        self.assertNotEqual(rules['answer_parent_static'], changed['answer_parent_static'])
+        for name, rule in rules.items():
+            if rule['layout'] != 'parent':
+                self.assertEqual(changed[name], rule)
+        pair = [rules['answer_parent_static'], rules['answer_split_static']]
+        self.assertTrue(objective_results._agreement(*pair, [1], 'answer')['same_execution'])
+        self.assertFalse(objective_results._agreement(*pair, [1], 'answer',
+                                                      single_pass=True)['same_execution'])
+
     def test_deadlines_choose_different_layouts_and_plans(self):
         data = calibration()
         rules = objectives.select(data)

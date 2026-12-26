@@ -1,0 +1,13 @@
+{
+  "module": "resident",
+  "started_utc": "2026-12-25T21:23:32.121805+00:00",
+  "completed_utc": "2026-12-25T21:30:50.663509+00:00",
+  "timing_rows": 7440,
+  "measured_rows": 6528,
+  "warmup_rows": 912,
+  "timings_sha256": "767ceba69bbbe1caff2bac29ef6c5c9fe840169dc7a9f95735b288e827065d52",
+  "complete": true,
+  "smoke": false,
+  "expected_measured_rows": 6528,
+  "mismatches": 0
+}

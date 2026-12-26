@@ -1,0 +1,54 @@
+{
+  "MoocRadar": {
+    "1": {
+      "events": 10864,
+      "groups": 2786,
+      "parent_bytes": 33432,
+      "mask_bytes": 3336
+    },
+    "10": {
+      "events": 108640,
+      "groups": 27860,
+      "parent_bytes": 334320,
+      "mask_bytes": 33360
+    },
+    "100": {
+      "events": 1086400,
+      "groups": 278600,
+      "parent_bytes": 3343200,
+      "mask_bytes": 333600
+    },
+    "1000": {
+      "events": 10864000,
+      "groups": 2786000,
+      "parent_bytes": 33432000,
+      "mask_bytes": 3336000
+    }
+  },
+  "Moodle": {
+    "1": {
+      "events": 36428,
+      "groups": 2382,
+      "parent_bytes": 28584,
+      "mask_bytes": 2856
+    },
+    "3": {
+      "events": 109284,
+      "groups": 7146,
+      "parent_bytes": 85752,
+      "mask_bytes": 8568
+    },
+    "30": {
+      "events": 1092840,
+      "groups": 71460,
+      "parent_bytes": 857520,
+      "mask_bytes": 85680
+    },
+    "300": {
+      "events": 10928400,
+      "groups": 714600,
+      "parent_bytes": 8575200,
+      "mask_bytes": 856800
+    }
+  }
+}

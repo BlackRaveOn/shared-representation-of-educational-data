@@ -1,0 +1,118 @@
+{
+  "MoocRadar": {
+    "1": {
+      "layout": "parent",
+      "plans": {
+        "0": "parent_scan",
+        "1": "parent_scan",
+        "2": "parent_scan",
+        "3": "parent_scan",
+        "4": "parent_scan"
+      },
+      "scores": {
+        "parent": 0.0025860124998568304,
+        "mask": 0.0026811583335681157
+      }
+    },
+    "10": {
+      "layout": "parent",
+      "plans": {
+        "0": "parent_lookup",
+        "1": "parent_lookup",
+        "2": "parent_lookup",
+        "3": "parent_scan",
+        "4": "parent_scan"
+      },
+      "scores": {
+        "parent": 0.0035848583333972783,
+        "mask": 0.00400126666727374
+      }
+    },
+    "100": {
+      "layout": "parent",
+      "plans": {
+        "0": "parent_lookup",
+        "1": "parent_lookup",
+        "2": "parent_lookup",
+        "3": "parent_lookup",
+        "4": "parent_scan"
+      },
+      "scores": {
+        "parent": 0.008402874999774212,
+        "mask": 0.015874004166562372
+      }
+    },
+    "1000": {
+      "layout": "parent",
+      "plans": {
+        "0": "parent_lookup",
+        "1": "parent_lookup",
+        "2": "parent_lookup",
+        "3": "parent_lookup",
+        "4": "parent_scan"
+      },
+      "scores": {
+        "parent": 0.07017467083308777,
+        "mask": 0.16005375416686243
+      }
+    }
+  },
+  "Moodle": {
+    "1": {
+      "layout": "parent",
+      "plans": {
+        "0": "parent_scan",
+        "1": "parent_lookup",
+        "2": "parent_scan",
+        "3": "parent_scan",
+        "4": "parent_scan"
+      },
+      "scores": {
+        "parent": 0.0029349500003566695,
+        "mask": 0.003018395833502533
+      }
+    },
+    "3": {
+      "layout": "parent",
+      "plans": {
+        "0": "parent_lookup",
+        "1": "parent_lookup",
+        "2": "parent_lookup",
+        "3": "parent_scan",
+        "4": "parent_scan"
+      },
+      "scores": {
+        "parent": 0.003488062500006587,
+        "mask": 0.0038865833334966737
+      }
+    },
+    "30": {
+      "layout": "parent",
+      "plans": {
+        "0": "parent_lookup",
+        "1": "parent_lookup",
+        "2": "parent_lookup",
+        "3": "parent_lookup",
+        "4": "parent_scan"
+      },
+      "scores": {
+        "parent": 0.008502058332851448,
+        "mask": 0.01440830416671209
+      }
+    },
+    "300": {
+      "layout": "parent",
+      "plans": {
+        "0": "parent_lookup",
+        "1": "parent_lookup",
+        "2": "parent_lookup",
+        "3": "parent_lookup",
+        "4": "parent_scan"
+      },
+      "scores": {
+        "parent": 0.0691346083337218,
+        "mask": 0.1477244291666769
+      }
+    }
+  }
+}

@@ -169,6 +169,37 @@ def full_counts(client, table, changes, plan):
     return counts[np.union1d(gid, present)]
 
 
+def scan_parent(client, table, changes, plan):
+    """Recover keys, sizes and corrected counts from history and the journal alone."""
+    eid, gid, _, new = changes
+    if plan == 'array':
+        raw = client.query_np(f'SELECT eid,gid,is_correct FROM {table} ORDER BY eid')
+        bits = raw['is_correct'].copy()
+        bits[np.searchsorted(raw['eid'], eid)] = new
+        sizes = np.bincount(raw['gid'])
+        sums = np.bincount(raw['gid'], weights=bits)
+    elif plan == 'sql':
+        updates = ExternalData(file_name='updates', data=eid.astype('<u8', copy=False).tobytes(),
+                               fmt='RowBinary', structure='id UInt64')
+        rows = client.query_np(f'SELECT gid,count() AS n,sum(is_correct) AS s FROM {table} '
+                               'WHERE eid NOT IN (SELECT id FROM updates) GROUP BY gid',
+                               external_data=updates)
+        length = 1 + max(int(gid.max(initial=0)), int(rows['gid'].max()) if len(rows) else 0)
+        # A group replaced in full has no row in the SQL result.
+        sizes = np.bincount(gid, minlength=length)
+        sums = np.bincount(gid, weights=new, minlength=length)
+        if len(rows):
+            sizes[rows['gid']] += rows['n'].astype(np.int64)
+            sums[rows['gid']] += rows['s']
+    else:
+        raise ValueError(plan)
+    keys = np.flatnonzero(sizes)
+    counts = sums[keys].astype(np.int64)
+    stamp = perf_counter()
+    state = np.column_stack((keys, sizes[keys], counts)).astype(ad.WORD).tobytes()
+    return counts, (state, b''), stamp
+
+
 def complete_scan(client, db, layout, changes, counts, reader):
     """After the response, reconstruct the fixed extension too, charging its lookups."""
     payload = ad.fetch(client, db, layout)
@@ -207,12 +238,15 @@ def encode(data, name):
     return ad.build(data, 'bitmap') if name == 'bitmap' else placement.encode(data, name)
 
 
-def trial(client, db, variant, rules, changes):
+def trial(client, db, variant, rules, changes, *, single_pass=False):
     reader = MembershipReader(client, db+'.history')
     t = perf_counter()
     layout, plan = dispatch(variant, rules, len(changes[0]))
     scan = plan in ('array', 'sql')
-    if scan:
+    if scan and layout == 'parent' and single_pass:
+        counts, fresh, stamp = scan_parent(client, db+'.history', changes, plan)
+        history_queries, returned = 1, None
+    elif scan:
         counts = full_counts(client, db+'.history', changes, plan)
         stamp = perf_counter()
         fresh = complete_scan(client, db, layout, changes, counts, reader)
@@ -228,10 +262,13 @@ def trial(client, db, variant, rules, changes):
     metrics = dict(variant=variant, layout=layout, plan=plan, seconds=stamp-t,
                    total_seconds=finished-t, history_queries=history_queries,
                    retrieved_values=returned)
+    if single_pass:
+        metrics['single_pass_parent'] = True
+        metrics['snapshot_reads'] = int(not (scan and layout == 'parent'))
     return counts, fresh, metrics
 
 
-def measure(client, db, data, log, phase, rules, smoke, singles, choices):
+def measure(client, db, data, log, phase, rules, smoke, singles, choices, *, single_pass=False):
     seeds = SEEDS[phase][:1] if smoke else SEEDS[phase]
     rounds, warm = (1, 1) if smoke else (ROUNDS[phase], WARMUPS)
     collected = []
@@ -254,7 +291,7 @@ def measure(client, db, data, log, phase, rules, smoke, singles, choices):
                 oracle = ad.totals(data.group, corrected)[:, 2]
                 rows, outputs = [], {}
                 for order, variant in enumerate(schedules[case][k]):
-                    answer, fresh, metrics = trial(client, db, variant, rules, changes)
+                    answer, fresh, metrics = trial(client, db, variant, rules, changes, single_pass=single_pass)
                     assert np.array_equal(answer, oracle)
                     layout = metrics['layout']
                     if layout in outputs:
@@ -278,10 +315,12 @@ def measure(client, db, data, log, phase, rules, smoke, singles, choices):
 
 
 def run(out, moodle_zip, connection_file=None, *, reference='measurements', history_path=None, smoke=False,
-        compare_objectives=False):
+        compare_objectives=False, single_pass=False):
     """Fit once per dataset, save the rule, and only then generate evaluation journals."""
     if not __debug__:
         raise RuntimeError('Assertions must be enabled')
+    if single_pass and not compare_objectives:
+        raise ValueError('The single-pass control requires the complete layout-by-plan grid')
     out = Path(out)
     out.mkdir(parents=True, exist_ok=False)
     if compare_objectives:
@@ -302,6 +341,8 @@ def run(out, moodle_zip, connection_file=None, *, reference='measurements', hist
             design.update(timers=objectives.TIMERS, scan_pooling='answer only',
                           detailed_layouts=LAYOUTS[1:], plan_order=PLANS,
                           workload_weights='equal', policies=objectives.POLICIES)
+        if single_pass:
+            design.update(single_pass_parent=True, scan_pooling='answer only, detailed layouts')
         log.save('design.json', design)
         with closing(runtime.connect()) as client:
             info = runtime.environment(client)
@@ -320,7 +361,8 @@ def run(out, moodle_zip, connection_file=None, *, reference='measurements', hist
                         splits, masks = placement.unpack(extra)
                         storage[layout] = dict(splits=len(splits), masks=len(masks))
                     singles = singleton_schedule(data, smoke)
-                    rows = measure(client, db, data, log, 'calibration', {}, smoke, singles, candidates)
+                    rows = measure(client, db, data, log, 'calibration', {}, smoke, singles, candidates,
+                                   single_pass=single_pass)
                     calibration = pd.DataFrame(rows)
                     rules = (objectives.select if compare_objectives else select)(calibration)
                     metadata = dict(storage=storage, rules=rules)
@@ -328,7 +370,8 @@ def run(out, moodle_zip, connection_file=None, *, reference='measurements', hist
                         metadata['winners'] = objectives.winners(calibration, rules)
                     log.save(data.name+'.json', metadata)
                     print(data.name, metadata.get('winners', rules), flush=True)
-                    measure(client, db, data, log, 'test', rules, smoke, singles, policies)
+                    measure(client, db, data, log, 'test', rules, smoke, singles, policies,
+                            single_pass=single_pass)
         builds = 5 * design['builds']
         workload = sum((1 if smoke else len(SEEDS[p])*ROUNDS[p])*len(methods)
                        for p, methods in [('calibration', candidates), ('test', policies)])

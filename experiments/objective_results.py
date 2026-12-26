@@ -17,9 +17,11 @@ def verify(folder):
     folder = Path(folder)
     meta = json.loads((folder/'run_complete.json').read_text())
     design = json.loads((folder/'design.json').read_text())
+    control = design.get('single_pass_parent', False)
+    pooling = 'answer only, detailed layouts' if control else 'answer only'
     if (design['timers'] != ob.TIMERS or design['bins'] != list(rt.BINS)
             or design['calibration'] != list(ob.CALIBRATE) or design['test'] != list(ob.EVALUATE)
-            or design['scan_pooling'] != 'answer only' or design['workload_weights'] != 'equal'):
+            or design['scan_pooling'] != pooling or design['workload_weights'] != 'equal'):
         raise ValueError('Inconsistent objectives or policy labels in the design')
     path = folder/'timings.jsonl'
     if (meta['module'] != 'objectives' or not meta['complete'] or meta['smoke'] or meta['mismatches']
@@ -41,6 +43,14 @@ def verify(folder):
         raise ValueError('Unexpected trial phase or seed overlap')
     for trials, phase, variants in [(cal, 'calibration', ob.CALIBRATE), (test, 'test', ob.EVALUATE)]:
         check_grid(trials, phase, variants)
+        if control:
+            direct = trials.layout.eq('parent') & trials.plan.isin(['array', 'sql'])
+            if (not trials.single_pass_parent.eq(True).all()
+                    or not trials.snapshot_reads.eq((~direct).astype(int)).all()
+                    or not trials.loc[direct, 'history_queries'].eq(1).all()):
+                raise ValueError('Incorrect single-pass scan accounting')
+        elif 'single_pass_parent' in trials:
+            raise ValueError('Unexpected single-pass trials in the original protocol')
         sizes = trials.case.map(rt.SIZES)
         if (not trials.order.isin(range(len(variants))).all() or not np.isfinite(trials.total_seconds).all()
                 or not (sizes.isna() | sizes.eq(trials.messages)).all()):
@@ -75,7 +85,7 @@ def _comparisons(winners, rules, objective, case):
     return ids, pairs
 
 
-def _agreement(a, b, buckets, objective):
+def _agreement(a, b, buckets, objective, *, single_pass=False):
     """Compare the work at the selected endpoint, apart from dispatch overhead."""
     same_layout = a['layout'] == b['layout']
     same_plan = same_execution = True
@@ -85,6 +95,8 @@ def _agreement(a, b, buckets, objective):
         # A scan answers before fetching the layout. A singleton cannot use a
         # smaller complement in an unresolved cell, even with the min plan.
         scan = objective == 'answer' and p == q and p in ('array', 'sql')
+        if single_pass and not same_layout and 'parent' in (a['layout'], b['layout']):
+            scan = False
         singleton = i == 0 and {p, q} == {'j', 'min'}
         if not (scan or (same_layout and (p == q or singleton))):
             same_execution = False
@@ -128,6 +140,7 @@ def latency_summary(test, choices, threshold_ms=100.0):
 def summarize(path='measurements/objectives'):
     """Pair rounds within sessions, giving each workload one sixth of the mix."""
     test, choices, uncertainty = verify(path)
+    single_pass = 'single_pass_parent' in test
     timers = list(ob.TIMERS.values())
     means, contrasts = [], []
     for dataset, frame in test.groupby('dataset'):
@@ -151,7 +164,8 @@ def summarize(path='measurements/objectives'):
                     a, b = ids[baseline], ids[variant]
                     if (a, b) not in cache:
                         cache[a, b] = contrast(part, a, b, uncertainty, timer)
-                    agreement = _agreement(rules[a], rules[b], buckets, objective)
+                    agreement = _agreement(rules[a], rules[b], buckets, objective,
+                                           single_pass=single_pass)
                     contrasts.append(dict(cache[a, b], **labels, timer=timer, baseline=baseline,
                                           variant=variant, baseline_id=a, variant_id=b, **agreement))
     return dict(choices=choices, means=means, contrasts=contrasts,

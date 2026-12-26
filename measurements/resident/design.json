@@ -1,0 +1,61 @@
+{
+  "smoke": false,
+  "cases": [
+    "one",
+    "four",
+    "sixty_four",
+    "five_twelve",
+    "independent",
+    "clustered"
+  ],
+  "seed": 341777,
+  "bins": [
+    1,
+    8,
+    128,
+    1024
+  ],
+  "factors": {
+    "MoocRadar": [
+      1,
+      10,
+      100,
+      1000
+    ],
+    "Moodle": [
+      1,
+      3,
+      30,
+      300
+    ]
+  },
+  "rounds": {
+    "calibration": 4,
+    "test": 8
+  },
+  "sessions": {
+    "calibration": 1,
+    "test": 3
+  },
+  "warmups": 1,
+  "inputs": {
+    "MoocRadar": {
+      "history": "de254133777c93a1f82b15753c0490e9bf61e08ba79db28ce2eabe0209e8c82c",
+      "overlay": "5118e7afcdbbcbd9ae89d0b39c5752027db930027cdd2c19256b2d6d36bd8368"
+    },
+    "Moodle": {
+      "records_sha256": "9024f63c8c423f073087d0478d8b16305717fb265a00f66a2eca2eb51acffa51"
+    }
+  },
+  "budget_percent": 10,
+  "uncertainty": {
+    "seed": 342001,
+    "resamples": 10000,
+    "primary_block_length": 2,
+    "sensitivity_block_lengths": [
+      1,
+      2,
+      4
+    ]
+  }
+}

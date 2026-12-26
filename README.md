@@ -1,6 +1,6 @@
-# Shared representations of educational data
+# Constructing and Maintaining a Shared Data Representation for Educational Analytics
 
-Experiments for *Adaptive Detail in Shared Data Representations for Educational Analytics*, by Denis S. Vedenskiy, HSE University.
+Reproducibility materials for the article by Denis S. Vedenskiy and Sergey A. Slastnikov, HSE University.
 
 The study compares separate and shared aggregate representations on MoocRadar, ALPACAS, and the Moodle Student Interaction Dataset. It measures storage, construction, query response, and update costs, with additional experiments on representation selection, scaling, and selective maintenance.
 
@@ -48,7 +48,7 @@ The notebook imports the Python functions directly. To run the main campaign and
 from experiments.run import run_experiment
 from experiments.selection_budgets import measure_budgets
 from experiments.correction_rates import run as measure_rates
-from experiments import adaptive, smaller_side, routing, objectives
+from experiments import adaptive, smaller_side, routing, objectives, resident
 
 if __name__ == "__main__":
     results = run_experiment(mode="measure", connection_file=".env")
@@ -59,6 +59,8 @@ if __name__ == "__main__":
     smaller_side.run(results / "smaller_side", "local_data/moodle.zip", connection_file=".env")
     routing.run(results / "routing", "local_data/moodle.zip", connection_file=".env")
     objectives.run(results / "objectives", "local_data/moodle.zip", connection_file=".env")
+    objectives.run(results / "single_pass", "local_data/moodle.zip", connection_file=".env", single_pass=True)
+    resident.run(results / "resident", "local_data/moodle.zip", connection_file=".env")
 ```
 
 `run_experiment` runs each measurement stage in a fresh worker process to isolate it from the notebook kernel. Preparation and analysis execute in the calling Python process. The function returns a `Path` to the completed results and raises an exception on failure.
@@ -149,7 +151,7 @@ smaller_side.run("outputs/smaller_side", "local_data/moodle.zip", connection_fil
 
 The main measurements cover snapshot construction, active part bytes, count response and in-memory state completion. Publication includes an atomic table exchange and synchronous retirement of the old table. The decision audit uses the fixed MoocRadar models and is outside the timers. In each output directory, `design.json` describes inputs and schedules, `timings.jsonl` contains raw rounds, and `run_complete.json` records integrity and completion. The decision checks are in `adaptive/decisions.json`.
 
-## Response-only calibration (Supplement, Section X)
+## Response-only calibration (Tables S28 and S29)
 
 The optional record for a group stores either a split or a 64-bit outcome mask. Both require 12 encoded bytes including the tagged group key. A mask is eligible only when all event IDs in the group have distinct residues modulo 64. Membership is fixed. A changed membership, repeated event ID, non-binary update or stale source version requires separate handling. The layout builder accepts 31-bit group IDs and 32-bit event IDs. The full plans use compact nonnegative group keys as in the two measured windows.
 
@@ -176,13 +178,16 @@ The analysis reconstructs all choices from calibration rows and checks every tes
 
 ## Calibration for each timing objective
 
-Run the notebook with the included measurements to display Tables 9–11 and Supplement Table 33 directly and inspect the underlying comparisons.
+Run the notebook with the included measurements to display Tables 9–13 and Table S33 directly and inspect the underlying comparisons.
 
-| Article | Input directory under `measurements/` | Analysis module in `experiments/` |
+| Article and supplementary material | Input directory under `measurements/` | Analysis module in `experiments/` |
 | --- | --- | --- |
 | Table 9: correction rates | `correction_rates/` | `correction_rates` |
 | Table 10: smaller-side retrieval | `smaller_side/` | `smaller_side` |
-| Table 11: fixed and adaptive plans | `objectives/` | `objective_results` |
+| Table 11 and Tables S30–S33: fixed and adaptive plans | `objectives/` | `objective_results` |
+| Table 12 and Table S34: single-pass Parent control | `single_pass/` | `objective_results` |
+| Tables S35–S38: paired timers, workload mix and calibration cost | `objectives/`, `single_pass/` | `tradeoffs`, `objective_results` |
+| Table 13 and Tables S39–S42: resident state at each scale | `resident/` | `resident`, `scale_results` |
 
 ```python
 from experiments import objective_results
@@ -200,9 +205,63 @@ For a new paired run with prepared inputs, use `objectives.run("outputs/objectiv
 
 ### Latency and sensitivity to slow observations
 
-The supplementary material accompanying the article reports the full protocol, frozen plans, per-workload estimates and sensitivity checks. The final notebook section uses `study["latency"]` to reproduce Table 33 from the paired test journals. No additional database run is needed.
+The supplementary material accompanying the article reports the full protocol, frozen plans, per-workload estimates and sensitivity checks. The notebook uses `study["latency"]` to reproduce Table S33 from the paired test journals. No additional database run is needed.
 
 On Moodle the mean response time reduction was 4.8% with all 864 pairs. Two pairs accounted for 85.2% of the summed difference. Omitting both observations in any pair with a time above 100 ms reduced the estimate to 0.7%. Neither the median nor the 95th percentile improved. Applying the same check separately to time through the refresh removed two different pairs and changed the reduction from 17.6% to 15.3%. The primary results keep all pairs.
+
+## Single-pass control and workload sensitivity
+
+The reference scans read the prepared snapshot after producing the corrected counts. For Parent alone, the history and replacement journal also determine the group sizes. In the control, Array and SQL use this information to serialize the new Parent state without fetching the previous one. The SQL plan adds replacement counts and sums even for groups with no unchanged events. The other layouts retain their original refresh paths. Only detailed layouts pool scan response times in this calibration.
+
+The control reuses the windows, trial order and 1,728 test journals, with a separate calibration. Each series has 39,228 measured trials. Compare policies **within** a series. Do not pool the series or subtract times from policies optimized for different objectives.
+
+| Total time per batch, equal mix | Adaptive Parent | Adaptive Mask | Mask vs. Parent | Adaptive vs. fixed Mask |
+|---|---:|---:|---:|---:|
+| MoocRadar | 4.005 ms | 5.796 ms | 44.7% longer | 6.6% shorter |
+| Moodle | 5.601 ms | 6.947 ms | 24.0% longer | 15.3% shorter |
+
+With one replacement per batch, adaptive Mask took 6.4% less time on MoocRadar and 9.0% less on Moodle than adaptive Parent. Parent finished sooner for each of the other five workloads. With this mix, the extra calibration time for all four layouts was not recovered. Both policies can use the same calibration grid.
+
+```python
+from experiments import objective_results, tradeoffs
+
+control = objective_results.summarize("measurements/single_pass")
+reference = tradeoffs.summarize("measurements/objectives")
+paired = tradeoffs.summarize("measurements/single_pass")
+```
+
+`control["contrasts"]` contains per-workload and overall estimates. In `paired["comparisons"]`, the objective selects a policy and the endpoint selects a timer from that same execution. The subsets keep the calibrated plans fixed and average the corresponding workloads within each paired round. `paired["calibration"]` compares the time spent measuring all 16 combinations with the four Parent plans alone. It excludes builds, warm-ups, logging and verification. Each estimate assumes the same workload mix without refitting. The notebook reports a break-even point only when the interval for the saving is positive.
+
+## Scaling with resident state
+
+The counts-only and mask layouts both keep their group counts in memory. At each scale, calibration chooses one layout for the window and one execution plan per batch size range. The test compares the frozen policy with a full scan and a selective lookup using counts alone. A separate comparison holds the lookup strategy fixed and changes only the layout.
+
+```python
+from experiments import scale_results
+
+scaling = scale_results.summarize("measurements/resident")
+```
+
+`scaling["choices"]` records the layout and plans for each dataset and replication factor. `scaling["means"]` reports response and completion times in milliseconds. Use `scaling["comparisons"]` to inspect the paired reductions and 95% intervals by workload. The mix weights all six workloads equally. Replication increases the number of records without introducing new learners.
+
+Table 13 uses the six-workload mixture and total update time. Both baselines hold the same group boundaries and counts in memory. Scan fetches the ordered outcome column; lookup reads corrected outcomes only in unresolved groups. The selected policy is timed separately. The following times are means in milliseconds.
+
+| Dataset | Events | Scan | Lookup | Selected | Reduction vs. scan |
+|---|---:|---:|---:|---:|---:|
+| MoocRadar | 10,864 | 2.490 | 3.134 | 2.511 | -0.8% |
+| MoocRadar | 108,640 | 3.904 | 4.389 | 3.280 | 16.0% |
+| MoocRadar | 1,086,400 | 16.552 | 17.055 | 8.669 | 47.6% |
+| MoocRadar | 10,864,000 | 183.986 | 140.310 | 70.339 | 61.8% |
+| Moodle | 36,428 | 2.889 | 3.790 | 2.970 | -2.8% |
+| Moodle | 109,284 | 3.851 | 4.755 | 3.617 | 6.1% |
+| Moodle | 1,092,840 | 15.210 | 17.558 | 8.682 | 42.9% |
+| Moodle | 10,928,400 | 184.158 | 173.194 | 69.834 | 62.1% |
+
+On both datasets, switching between lookups and scans reduced mean total update time relative to scanning alone at all three replicated scales, but not in the original windows. The smallest tested windows showing a reduction contained 108,640 events on MoocRadar and 109,284 on Moodle. These measurements do not establish the exact crossover point.
+
+Calibration selected counts alone in all eight windows. On the four largest windows, the same choices follow from a simple rule: use lookup for up to 1,024 corrections and scan otherwise. `scaling["threshold"]` reconstructs this comparison from fixed-plan timings after the experiment. It does not time an additional policy. The last bin boundary is not an estimated crossover.
+
+Each window uses 24 calibration batches and 144 test batches in three sessions. Each test round includes all six workloads. Paired 95% intervals use 10,000 circular block resamples within sessions, with block sizes 1, 2 (primary) and 4. The 6,528 measured executions exclude 912 warm-ups. Array setup, translating source identifiers into sorted local positions, verification and persistent publication are outside the timers. The test restores the source state before each trial. The notebook reproduces Supplement XIII, including memory and calibration costs. For a fresh run, call `resident.run("outputs/resident", "local_data/moodle.zip", connection_file=".env")` from the repository root with the prepared MoocRadar history.
 
 ## Datasets
 

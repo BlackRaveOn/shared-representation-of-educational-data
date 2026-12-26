@@ -1,0 +1,13 @@
+{
+  "module": "objectives",
+  "started_utc": "2026-12-25T20:59:25.186806+00:00",
+  "completed_utc": "2026-12-25T21:05:48.760248+00:00",
+  "timing_rows": 43270,
+  "measured_rows": 39228,
+  "warmup_rows": 4042,
+  "timings_sha256": "a4ab9bab394d94abd55792abb2e387c2016e2a3a5713fa05660ca97451f5d967",
+  "complete": true,
+  "smoke": false,
+  "expected_measured_rows": 39228,
+  "mismatches": 0
+}
